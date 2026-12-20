@@ -1,0 +1,3 @@
+case,minimum,nearest,alternating,farthest,maximum,temporal,paired,ordered,weighted
+1,16.0,16.5,121.5,512.0,528.0,528.0,926.4375,1611.328125,1238.1534486065184
+2,0.0,,243.0,512.0,512.0,528.0,2520.21875,4400.0,3179.7518697893665

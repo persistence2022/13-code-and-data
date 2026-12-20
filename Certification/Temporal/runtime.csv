@@ -1,0 +1,2 @@
+system,release,version,machine,python,numpy,blas,blas_version,requested_threads,verified_blas_threads
+Windows,11,10.0.26200,AMD64,3.12.16,2.3.5,scipy-openblas,0.3.30,1,1

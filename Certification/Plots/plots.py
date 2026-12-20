@@ -77,20 +77,39 @@ for ax,N,label in [(a,257,'(a)'),(b,1025,'(b)')]:
     ax.set_ylim(lo,hi+.46*(hi-lo))
     ax.legend(loc='upper left',borderpad=.1,handlelength=1.5,fontsize=8.6)
 save(f,'Figure_10')
-f=plt.figure(figsize=(7.45,3.85))
-f.text(.045,.913,'Bounding peak rainflow demand and the loss at a selected site',fontweight='bold',fontsize=14)
-f.text(.045,.84,'Fixed discrete contact model     /     Finite histories     /     Fifth-power demand',color=grey,fontsize=10)
-a=f.add_axes([.103,.212,.345,.484])
-axis(a,'(a)   First acceptance at fixed order');step(a)
-b=f.add_axes([.565,.215,.399,.48])
-axis(b,'(b)   Two decisions at a near tie','x')
-b.barh([1,0],vals[:2],height=.46,color=[blue,orange])
-for i,(t,x) in enumerate(zip([10,5],vals[:2])):
+records=read('Temporal/fixed_paths.csv')
+def profile(ax,predictor,ga=False):
+    vals=[z for z in records if z['predictor']==predictor]
+    assert len(vals)==288
+    budget=np.arange(33)
+    for key,nm,col,ls in [('baseline','Ordered',grey,':'),('translated_temporal','Time',blue,'--'),('secant_temporal','Time + secant',green,'-')]:
+        stops=np.array([int(v[key]) for v in vals])
+        ax.step(budget,[(stops<=k).sum() for k in budget],lw=1.6,color=col,ls=ls,where='post',label=nm)
+    ax.set(xlim=(-.2,32.3),ylim=(0,300),xticks=[0,8,16,24,32],yticks=[0,72,144,216,288],xlabel='Equilibrium queries',ylabel='Accepted histories')
+    if ga:ax.legend(loc='lower right',handlelength=1.5,fontsize=8.7)
+f,(a,b)=plt.subplots(1,2,figsize=(7.18,2.89))
+f.subplots_adjust(left=.095,right=.976,bottom=.187,top=.833,wspace=.32)
+for ax,key,tag in [(a,'interpolated','(a)'),(b,'frozen','(b)')]:
+    axis(ax,tag);profile(ax,key)
+f.legend(*a.get_legend_handles_labels(),loc='upper center',ncol=3,bbox_to_anchor=(.52,1.015),columnspacing=2,handlelength=2)
+save(f,'Figure_14')
+f=plt.figure(figsize=(7.55,3.72))
+f.text(.047,.916,'Can a selected site capture 95% of peak rainflow demand?',fontweight='bold',fontsize=14)
+f.text(.047,.842,'Stress intervals at fixed sites     /     Finite blocks     /     Unilateral contact',color=grey,fontsize=10)
+a=f.add_axes([.104,.225,.347,.466])
+axis(a,'(a)   Ring histories at fixed order');profile(a,'interpolated')
+a.legend(loc='upper left',handlelength=1.5,fontsize=8.6,borderpad=.1)
+b=f.add_axes([.568,.225,.388,.466])
+axis(b,'(b)   Eccentric crosshead','x')
+d=read('Study/shifted_ramp.csv')[4]
+v=[100*float(d[k]) for k in ['width','loss']]
+b.barh([1,0],v,height=.46,color=[blue,orange])
+for i,(t,x) in enumerate(zip([10,5],v)):
     y=1-i
     b.plot([t,t],[y-.29,y+.29],color=navy,lw=1.35,ls='--')
-    b.text(.22,y,['Width','Loss'][i]+f'  {x:.2f}%',color='white',va='center',fontsize=9.2,fontweight='bold')
-    b.text(t+.2,y+.27,f'{t}% limit',fontsize=8.4)
-b.set(xlim=(0,13.4),ylim=(-.45,1.65),xticks=[0,5,10],yticks=[],xlabel='Width or loss (%)')
-f.text(.045,.04,f'{total("hybrid"):,} to {total("combined"):,} queries over 72 histories',fontsize=10.0,color=green,fontweight='bold')
-f.text(.555,.04,'A narrow peak interval can miss the critical site.',fontsize=9.8,color=orange,fontweight='bold')
+    b.text(.23,y,['Width','Loss'][i]+f'  {x:.2f}%',color='white',va='center',fontsize=9.1,fontweight='bold')
+    b.text(t+.16,y+.27,f'{t}% limit',fontsize=8.3)
+b.set(xlim=(0,13.7),ylim=(-.45,1.65),xticks=[0,5,10],yticks=[],xlabel='Width or loss (%)')
+f.text(.045,.045,'7,741 to 3,153 queries across 288 histories',fontsize=10,color=green,fontweight='bold')
+f.text(.546,.045,'Peak width passes. Site retention fails.',fontsize=10,color=orange,fontweight='bold')
 save(f,'Graphical_Abstract')

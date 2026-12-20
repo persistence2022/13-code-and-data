@@ -25,6 +25,12 @@ python Certification/Ring/online.py
 python Certification/Ring/ordered.py
 python Certification/Ring/site_choice.py
 python Certification/Study/crosshead.py
+python -B Certification/Study/selection.py
+python -B Certification/Intervals/interval_boxes.py
+python -B Certification/Temporal/replay_temporal.py
+python -B Certification/Temporal/adaptive_temporal.py --repeats 4
+python -B Certification/Grillage/grillage.py
+python -B Certification/Grillage/placement.py
 python Strip/strip_comparison.py --repeats 1
 python Certification/Continuum/prefix.py
 ```
@@ -33,7 +39,12 @@ python Certification/Continuum/prefix.py
 * **Rings.** The three fixed query sequences and adaptive policies use the same 72 histories. The branch calculation prints summary statistics. Replay and online acquisition write to `Certification/Ring/rerun`. The [ordered-range calculation](Certification/Ring/README_ordered.txt) writes three tables to `Certification/Ring/recomputed`. The scripts accept `--out` to redirect these outputs.
 * **Strip.** A single sweep gives the operation counts for comparison with [the supplied tables](Strip/results). The default output is `Strip/recomputed`. Use ten repeats for the timing study. See [the strip model](Strip/README.txt) for units and condensation.
 * **Three-dimensional example.** The last command recounts longitudinal stress histories at 45 exterior sites under four conditions. These observations illustrate the effect of stress recovery and contact assumptions. The discrete certificates address the specified discrete equilibrium.
-* **Site selection.** [Ring decisions](Certification/Ring/README_selection.md) and [the crosshead study](Certification/Study/README.md) give the first acceptance for each rule in Table 5. The crosshead uses prescribed perturbations. Its case frequencies describe the chosen parameter grid.
+* **Site selection.** [Ring decisions](Certification/Ring/README_selection.md) and [the crosshead study](Certification/Study/README.md) give the first acceptance for each rule in Table 5. The crosshead uses prescribed perturbations. Its case frequencies describe the chosen parameter grid. The selection calculation compares nominal histories and gives the nine additional ramp cases.
+* **Interval extrema.** [The finite-box study](Certification/Intervals/README.md) compares projected minima, candidate signals and temporal bounds with direct extrema. See Section S20.
+* **Query counts and timing.** [The temporal study](Certification/Temporal/README.md) separates fixed-order replay on 288 histories from adaptive acquisition on 72. Use the four timed sweeps of the adaptive study for Section S21. Table 2 uses a separate experiment.
+* **Sensor placement.** [The grillage study](Certification/Grillage/README.md) solves 12 loading histories at two resolutions and evaluates all 255 nonempty installations. Section S22 and Figure 15 use the record-specific choices.
+
+Run timing experiments in separate processes on an otherwise idle machine. Plotting reads the supplied tables directly. To plot recomputed results, copy the corresponding tables into the locations in [Figure_map.csv](Figure_map.csv) in a working copy.
 
 For Table 2 run `python Certification/Ring/matched_cost.py --repeats 4` in a fresh process. See [the timing protocol](Certification/Ring/README_cost.txt) for common preparation, calibration, fitting and online work. For the separate measurements with per-path fitting in Section S13.3 and for the strip, run `python Certification/Ring/benchmark.py` and `python Strip/strip_comparison.py --repeats 10` separately on an otherwise idle machine. Wall times depend on the hardware and numerical libraries.
 
@@ -67,8 +78,9 @@ python Vector/render.py
 | Article figures | Source |
 | --- | --- |
 | 01 and 09 | Editable PowerPoint diagrams in the companion artwork |
-| 02, 05, 10 and the graphical abstract | `Certification/Plots/plots.py` reads the ring and beam tables and writes to `Certification/Plots/rendered` |
+| 02, 05, 10, 14 and the graphical abstract | `Certification/Plots/plots.py` reads the ring, beam, temporal and crosshead tables and writes to `Certification/Plots/rendered` |
 | 13 | Editable PowerPoint drawing and plot in `Figures/Figure_13.pptx` with [the plotted points](Certification/Study/ramp_plot.csv) and [thresholds](Certification/Study/crosshead_thresholds.csv) |
+| 15 | Editable PowerPoint drawing and plot in `Figures/Figure_15.pptx` with [geometry](Certification/Grillage/model.json) and [placement outcomes](Certification/Grillage/placement.csv) |
 | 03, 04, 06, 07, 08, 11, 12 | Local model labels 03, 20, 09, 12, 13, 14, 17, respectively |
 | S1 to S12 | Matching supplementary labels |
 

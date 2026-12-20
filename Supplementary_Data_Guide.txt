@@ -14,6 +14,18 @@ Start MATLAB in Code_and_Data and select the intended Python interpreter with RE
 
 Single-threaded comparisons in Certification/Ring and Strip use separate timing protocols. See README.md for the commands and Certification/Ring/README_cost.txt for Table 2. The additional 216 ring paths in Certification/Ring/selection_paths.csv are distinct from the phase-amplitude calculations in Code_and_Data. The two-rod study is in Certification/Study.
 
+ARTICLE AND SUPPLEMENTARY CALCULATIONS
+
+For the current article, use the root README.md for execution order and the individual guides in Certification for field names, conventions and output locations. Section numbers in this block refer to the accompanying Supplementary Information.
+
+S19. Certification/Study/controls.csv compares site choices, stopping rules and stress intervals on the two-rod grid. The separate ramp calculations in shifted_ramp.csv supply the crosshead panel of the graphical abstract.
+
+S20. Certification/Intervals contains the interval-box inputs, extrema comparisons and worked examples. Candidate histories and the bounds use the same intervals at each time. The demand uses half-cycle weighting and the stated reference stress.
+
+S21. Certification/Temporal/fixed_paths.csv records stopping budgets for both predictors. The corresponding totals give Table 6. The online study uses online_paths.csv for the adaptive decisions and online_sweeps.csv for the four measured repetitions. The queries exclude calibration. Total times include calibration and fitting for the adaptive strategies.
+
+S22. Certification/Grillage/model.json defines the beam grid, supports and loads. The reference and selection tables distinguish the 12 loading histories and their two sampling resolutions. In placement.csv each row specifies one interval method and one subset of the eight rods. The positive count tests retention alone. The joint count also requires the peak width criterion. Timing and cost tables refer to equilibrium and certification with all rods available.
+
 MATLAB OPERATIONS
 
 run_research('verify')

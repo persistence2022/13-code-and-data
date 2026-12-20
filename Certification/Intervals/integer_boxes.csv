@@ -1,0 +1,6 @@
+n,boxes,nearest_defined,nearest_above,alternating_below,farthest_below,both_below,temporal_above
+2,36,10,0,11,3,0,0
+3,216,96,2,88,64,35,0
+4,1296,712,26,629,491,262,0
+5,7776,4812,234,4219,3502,2134,0
+6,46656,31120,1810,27466,23953,15129,0

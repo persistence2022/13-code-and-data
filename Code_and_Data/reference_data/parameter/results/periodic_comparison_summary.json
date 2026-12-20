@@ -1,0 +1,138 @@
+[
+  {
+    "operator_id": "O3",
+    "unique_cells": 2196,
+    "by_exponent": [
+      {
+        "m": 3,
+        "periodic_to_finite_min": 1.0452744434487553,
+        "periodic_to_finite_max": 1.5992824357142854,
+        "periodic_to_finite_maximum_at": {
+          "phase_degrees": 20,
+          "amplitude": 0.57,
+          "periodic_Dmax": 0.018780171954038867,
+          "finite_Dmax": 0.011742873888095385
+        },
+        "different_controlling_sets_count": 422,
+        "different_controlling_bolt_count": 422,
+        "periodic_closed_selected_regret_max": 0.9223337596205594,
+        "periodic_minus_finite_regret_min": -0.9357171859815377,
+        "periodic_minus_finite_regret_max": 0.09313249667011703,
+        "periodic_unilateral_to_closed_min": 0.9953774299757574,
+        "periodic_unilateral_to_closed_max": 27.657355670235944,
+        "periodic_suppression_cells_tolerance_1e_10": 1,
+        "periodic_minimum_ratio_at": {
+          "phase_degrees": 80,
+          "amplitude": 0.55,
+          "unilateral_Dmax": 0.009866594085065118,
+          "closed_Dmax": 0.009912414917128893
+        },
+        "periodic_maximum_ratio_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_Dmax": 2.8473824043959004,
+          "closed_Dmax": 0.10295208400780599
+        }
+      },
+      {
+        "m": 5,
+        "periodic_to_finite_min": 1.0753995598795072,
+        "periodic_to_finite_max": 1.8823045802790368,
+        "periodic_to_finite_maximum_at": {
+          "phase_degrees": 20,
+          "amplitude": 0.57,
+          "periodic_Dmax": 0.0013253147653800486,
+          "finite_Dmax": 0.0007040915584360854
+        },
+        "different_controlling_sets_count": 341,
+        "different_controlling_bolt_count": 341,
+        "periodic_closed_selected_regret_max": 0.9866875989833718,
+        "periodic_minus_finite_regret_min": -0.9902628761667389,
+        "periodic_minus_finite_regret_max": 0.10797830782339224,
+        "periodic_unilateral_to_closed_min": 0.9923075939294091,
+        "periodic_unilateral_to_closed_max": 252.92760521444933,
+        "periodic_suppression_cells_tolerance_1e_10": 1,
+        "periodic_minimum_ratio_at": {
+          "phase_degrees": 80,
+          "amplitude": 0.55,
+          "unilateral_Dmax": 0.0004538845877168048,
+          "closed_Dmax": 0.0004574031182402634
+        },
+        "periodic_maximum_ratio_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_Dmax": 5.719896043696158,
+          "closed_Dmax": 0.02261475586599746
+        }
+      }
+    ]
+  },
+  {
+    "operator_id": "O4",
+    "unique_cells": 2196,
+    "by_exponent": [
+      {
+        "m": 3,
+        "periodic_to_finite_min": 1.0676077381434714,
+        "periodic_to_finite_max": 1.5902520693088475,
+        "periodic_to_finite_maximum_at": {
+          "phase_degrees": 0,
+          "amplitude": 1.09,
+          "periodic_Dmax": 1.6203137164483778,
+          "finite_Dmax": 1.0189036994321257
+        },
+        "different_controlling_sets_count": 980,
+        "different_controlling_bolt_count": 980,
+        "periodic_closed_selected_regret_max": 0.48463511581607166,
+        "periodic_minus_finite_regret_min": -0.39600820143181437,
+        "periodic_minus_finite_regret_max": 0.126504315536472,
+        "periodic_unilateral_to_closed_min": 0.9999628290693311,
+        "periodic_unilateral_to_closed_max": 1.9311844210927818,
+        "periodic_suppression_cells_tolerance_1e_10": 17,
+        "periodic_minimum_ratio_at": {
+          "phase_degrees": 90,
+          "amplitude": 1.01,
+          "unilateral_Dmax": 0.8905447935401588,
+          "closed_Dmax": 0.890577897149429
+        },
+        "periodic_maximum_ratio_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_Dmax": 2.813217667712702,
+          "closed_Dmax": 1.4567317533147932
+        }
+      },
+      {
+        "m": 5,
+        "periodic_to_finite_min": 1.114003889195473,
+        "periodic_to_finite_max": 1.8770166160316182,
+        "periodic_to_finite_maximum_at": {
+          "phase_degrees": 180,
+          "amplitude": 1.15,
+          "periodic_Dmax": 2.750953614353546,
+          "finite_Dmax": 1.4655989674559207
+        },
+        "different_controlling_sets_count": 910,
+        "different_controlling_bolt_count": 910,
+        "periodic_closed_selected_regret_max": 0.6672476199043975,
+        "periodic_minus_finite_regret_min": -0.5165667882708429,
+        "periodic_minus_finite_regret_max": 0.1801669110439602,
+        "periodic_unilateral_to_closed_min": 0.9999963978553881,
+        "periodic_unilateral_to_closed_max": 2.981557005648724,
+        "periodic_suppression_cells_tolerance_1e_10": 17,
+        "periodic_minimum_ratio_at": {
+          "phase_degrees": 90,
+          "amplitude": 1.01,
+          "unilateral_Dmax": 0.8064213698581241,
+          "closed_Dmax": 0.8064242747149801
+        },
+        "periodic_maximum_ratio_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_Dmax": 5.581390756034457,
+          "closed_Dmax": 1.8719718407061159
+        }
+      }
+    ]
+  }
+]

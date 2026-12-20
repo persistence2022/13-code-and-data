@@ -1,0 +1,22 @@
+Software dependencies and reproduction
+
+MATLAB R2024b and Signal Processing Toolbox 24.2 run the discrete numerical models and scientific plots. The standard Python environment uses Python 3.12.14 with NumPy 2.3.5, pandas 3.0.1 and pypdf 6.10.0. The Python dependencies are listed in requirements.txt. Install them into the intended Python environment using
+
+python -m pip install -r requirements.txt
+
+Set RESEARCH_PYTHON to that Python executable before invoking run_research.m. The package README describes the unified operations and independent output directory. NumPy provides numerical arrays, pandas reads and processes the tabular fields, and pypdf preserves the vector figure canvas during PDF export.
+
+Abaqus/Standard 2025 is required only for new continuum finite-element solutions and ODB extraction. Abaqus supplies its own Python interface, including odbAccess and abaqusConstants. Analysis of the supplied extracted fields uses the standard Python environment and does not require a new finite-element solution.
+
+Third-party software remains under its provider's terms. MATLAB and Signal Processing Toolbox are MathWorks products that require an appropriate license. Abaqus is a Dassault Systemes SIMULIA product that requires an appropriate license. Their executables, installed libraries and commercial source are not included in this package. The custom counting code calls the public MATLAB rainflow interface for its fallback branch.
+
+NumPy, pandas and pypdf use BSD 3-Clause terms for the respective project distributions. Their installed distribution license files contain the applicable copyright notices and any bundled-component notices. These external packages are installed separately and are not redistributed here.
+
+Provider and license sources
+MATLAB: https://www.mathworks.com/products/matlab.html
+Signal Processing Toolbox: https://www.mathworks.com/products/signal.html
+Abaqus: https://www.3ds.com/products/simulia/abaqus
+Python: https://docs.python.org/3/license.html
+NumPy: https://github.com/numpy/numpy/blob/v2.3.5/LICENSE.txt
+pandas: https://github.com/pandas-dev/pandas/blob/v3.0.1/LICENSE
+pypdf: https://github.com/py-pdf/pypdf/blob/6.10.0/LICENSE

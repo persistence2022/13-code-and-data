@@ -1,0 +1,809 @@
+{
+  "runs": [
+    {
+      "name": "formal_h4_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 4.0,
+      "endpoints": 65,
+      "solid_elements": 480,
+      "fixed_material_points": 45,
+      "Dmax_m5": 6.885780077391012e-10,
+      "critical_material_id": 2,
+      "critical_xyz_mm": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "nearcritical_1percent_ids": [
+        2
+      ],
+      "envelope_D5": 1.8131160836780908e-12,
+      "envelope_to_fixedmax_ratio": 0.00263313097906123,
+      "instantaneous_controlling_identities": 7,
+      "instantaneous_identity_switches": 11,
+      "prefix_critical_identities_excluding_zero_start": 3,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 8.228360743287205e-09,
+      "max_moment_imbalance_scaled": 1.9418187009441206e-05,
+      "max_bolt_contact_imbalance_scaled": 4.992856180858022e-06,
+      "max_penetration_mm": 7.237354293465614e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002760452639056236,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00020839949604103074,
+      "contact_area_proxy_range_mm2": [
+        256.0,
+        1816.0
+      ],
+      "bolt_tension_range_N": [
+        3996.028076171875,
+        6618.8084716796875
+      ],
+      "max_gap_mm": 0.03490361571311951,
+      "max_U_mm": 0.038004204994622356,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 1.5427736025303602,
+      "maximum_closed_path_stress_difference_MPa": 0.0002677738666534979,
+      "observation_z_mm": 4,
+      "observation_role": "prescribed mid-plane membrane response",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h4_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 4.0,
+      "endpoints": 65,
+      "solid_elements": 480,
+      "fixed_material_points": 45,
+      "Dmax_m5": 0.003137937719983227,
+      "critical_material_id": 79,
+      "critical_xyz_mm": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "nearcritical_1percent_ids": [
+        79
+      ],
+      "envelope_D5": 1.797463438585079e-06,
+      "envelope_to_fixedmax_ratio": 0.000572816798478297,
+      "instantaneous_controlling_identities": 6,
+      "instantaneous_identity_switches": 7,
+      "prefix_critical_identities_excluding_zero_start": 6,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 8.228360743287205e-09,
+      "max_moment_imbalance_scaled": 1.9418187009441206e-05,
+      "max_bolt_contact_imbalance_scaled": 4.992856180858022e-06,
+      "max_penetration_mm": 7.237354293465614e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002760452639056236,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00020839949604103074,
+      "contact_area_proxy_range_mm2": [
+        256.0,
+        1816.0
+      ],
+      "bolt_tension_range_N": [
+        3996.028076171875,
+        6618.8084716796875
+      ],
+      "max_gap_mm": 0.03490361571311951,
+      "max_U_mm": 0.038004204994622356,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 31.57725828886032,
+      "maximum_closed_path_stress_difference_MPa": 0.00024360418319702148,
+      "observation_z_mm": 8,
+      "observation_role": "result-informed additional exterior bending response at same xy points",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h2_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 2.0,
+      "endpoints": 65,
+      "solid_elements": 3840,
+      "fixed_material_points": 45,
+      "Dmax_m5": 3.99600334148264e-10,
+      "critical_material_id": 2,
+      "critical_xyz_mm": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "nearcritical_1percent_ids": [
+        2
+      ],
+      "envelope_D5": 8.048289227191556e-13,
+      "envelope_to_fixedmax_ratio": 0.0020140847089996157,
+      "instantaneous_controlling_identities": 6,
+      "instantaneous_identity_switches": 12,
+      "prefix_critical_identities_excluding_zero_start": 3,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 5.714496575107786e-09,
+      "max_moment_imbalance_scaled": 1.4761958931632994e-05,
+      "max_bolt_contact_imbalance_scaled": 3.4618840784080224e-06,
+      "max_penetration_mm": 4.416444426169619e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002730953597537077,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00015599886369694284,
+      "contact_area_proxy_range_mm2": [
+        104.0,
+        1560.0
+      ],
+      "bolt_tension_range_N": [
+        3995.806396484375,
+        6627.3089599609375
+      ],
+      "max_gap_mm": 0.03737751394510269,
+      "max_U_mm": 0.039493136331834613,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 1.3672370240092278,
+      "maximum_closed_path_stress_difference_MPa": 0.0001265713945031166,
+      "observation_z_mm": 4,
+      "observation_role": "prescribed mid-plane membrane response",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h2_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 2.0,
+      "endpoints": 65,
+      "solid_elements": 3840,
+      "fixed_material_points": 45,
+      "Dmax_m5": 0.003887271421141904,
+      "critical_material_id": 79,
+      "critical_xyz_mm": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "nearcritical_1percent_ids": [
+        79
+      ],
+      "envelope_D5": 1.98601540246808e-07,
+      "envelope_to_fixedmax_ratio": 5.1090216949262544e-05,
+      "instantaneous_controlling_identities": 4,
+      "instantaneous_identity_switches": 9,
+      "prefix_critical_identities_excluding_zero_start": 4,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 5.714496575107786e-09,
+      "max_moment_imbalance_scaled": 1.4761958931632994e-05,
+      "max_bolt_contact_imbalance_scaled": 3.4618840784080224e-06,
+      "max_penetration_mm": 4.416444426169619e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002730953597537077,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00015599886369694284,
+      "contact_area_proxy_range_mm2": [
+        104.0,
+        1560.0
+      ],
+      "bolt_tension_range_N": [
+        3995.806396484375,
+        6627.3089599609375
+      ],
+      "max_gap_mm": 0.03737751394510269,
+      "max_U_mm": 0.039493136331834613,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 32.955702513456345,
+      "maximum_closed_path_stress_difference_MPa": 0.00028818845748901367,
+      "observation_z_mm": 8,
+      "observation_role": "result-informed additional exterior bending response at same xy points",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h2_n129",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 2.0,
+      "endpoints": 129,
+      "solid_elements": 3840,
+      "fixed_material_points": 45,
+      "Dmax_m5": 4.0219441679944375e-10,
+      "critical_material_id": 2,
+      "critical_xyz_mm": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "nearcritical_1percent_ids": [
+        2
+      ],
+      "envelope_D5": 8.382493828882562e-13,
+      "envelope_to_fixedmax_ratio": 0.002084189506057349,
+      "instantaneous_controlling_identities": 6,
+      "instantaneous_identity_switches": 12,
+      "prefix_critical_identities_excluding_zero_start": 3,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 8.84099108766375e-09,
+      "max_moment_imbalance_scaled": 1.4692014989939722e-05,
+      "max_bolt_contact_imbalance_scaled": 8.376017657307481e-06,
+      "max_penetration_mm": 4.611838448909111e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.00027380337733270944,
+      "max_abs_ALLCCDW_over_max_ALLSE": 3.896198130852812e-05,
+      "contact_area_proxy_range_mm2": [
+        104.0,
+        1564.0
+      ],
+      "bolt_tension_range_N": [
+        3995.7650146484375,
+        6634.920654296875
+      ],
+      "max_gap_mm": 0.03737752512097359,
+      "max_U_mm": 0.0394931458924347,
+      "response_states": 132,
+      "largest_fixed_history_range_MPa": 1.3689673021435738,
+      "maximum_closed_path_stress_difference_MPa": 6.717536598449536e-05,
+      "observation_z_mm": 4,
+      "observation_role": "prescribed mid-plane membrane response",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h2_n129",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 2.0,
+      "endpoints": 129,
+      "solid_elements": 3840,
+      "fixed_material_points": 45,
+      "Dmax_m5": 0.003917460012930625,
+      "critical_material_id": 79,
+      "critical_xyz_mm": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "nearcritical_1percent_ids": [
+        79
+      ],
+      "envelope_D5": 2.0109567478477677e-07,
+      "envelope_to_fixedmax_ratio": 5.133317867215152e-05,
+      "instantaneous_controlling_identities": 4,
+      "instantaneous_identity_switches": 9,
+      "prefix_critical_identities_excluding_zero_start": 4,
+      "preload_max_relative_error": 3.0517578125e-08,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 8.84099108766375e-09,
+      "max_moment_imbalance_scaled": 1.4692014989939722e-05,
+      "max_bolt_contact_imbalance_scaled": 8.376017657307481e-06,
+      "max_penetration_mm": 4.611838448909111e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.00027380337733270944,
+      "max_abs_ALLCCDW_over_max_ALLSE": 3.896198130852812e-05,
+      "contact_area_proxy_range_mm2": [
+        104.0,
+        1564.0
+      ],
+      "bolt_tension_range_N": [
+        3995.7650146484375,
+        6634.920654296875
+      ],
+      "max_gap_mm": 0.03737752512097359,
+      "max_U_mm": 0.0394931458924347,
+      "response_states": 132,
+      "largest_fixed_history_range_MPa": 33.006669729948044,
+      "maximum_closed_path_stress_difference_MPa": 0.00015952438116073608,
+      "observation_z_mm": 8,
+      "observation_role": "result-informed additional exterior bending response at same xy points",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h4d3_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 1.33333333333333,
+      "endpoints": 65,
+      "solid_elements": 12960,
+      "fixed_material_points": 45,
+      "Dmax_m5": 1.4357195764209017e-10,
+      "critical_material_id": 2,
+      "critical_xyz_mm": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "nearcritical_1percent_ids": [
+        2
+      ],
+      "envelope_D5": 6.885459563731526e-13,
+      "envelope_to_fixedmax_ratio": 0.004795824809254363,
+      "instantaneous_controlling_identities": 6,
+      "instantaneous_identity_switches": 12,
+      "prefix_critical_identities_excluding_zero_start": 3,
+      "preload_max_relative_error": 0.0,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 3.9727304500120945e-09,
+      "max_moment_imbalance_scaled": 1.1862286994062556e-05,
+      "max_bolt_contact_imbalance_scaled": 2.5063480093700086e-06,
+      "max_penetration_mm": 3.464948167675175e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002723314601214468,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00012185592809896466,
+      "contact_area_proxy_range_mm2": [
+        120.88888888888827,
+        1423.9999999999927
+      ],
+      "bolt_tension_range_N": [
+        3995.84228515625,
+        6630.40283203125
+      ],
+      "max_gap_mm": 0.03813157603144646,
+      "max_U_mm": 0.039918188375425635,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 1.1149872075766325,
+      "maximum_closed_path_stress_difference_MPa": 0.0001113787293434143,
+      "observation_z_mm": 4,
+      "observation_role": "prescribed mid-plane membrane response",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h4d3_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 1.33333333333333,
+      "endpoints": 65,
+      "solid_elements": 12960,
+      "fixed_material_points": 45,
+      "Dmax_m5": 0.004188063456718263,
+      "critical_material_id": 79,
+      "critical_xyz_mm": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "nearcritical_1percent_ids": [
+        79
+      ],
+      "envelope_D5": 1.4696602137500286e-07,
+      "envelope_to_fixedmax_ratio": 3.5091641493456364e-05,
+      "instantaneous_controlling_identities": 5,
+      "instantaneous_identity_switches": 11,
+      "prefix_critical_identities_excluding_zero_start": 4,
+      "preload_max_relative_error": 0.0,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 3.9727304500120945e-09,
+      "max_moment_imbalance_scaled": 1.1862286994062556e-05,
+      "max_bolt_contact_imbalance_scaled": 2.5063480093700086e-06,
+      "max_penetration_mm": 3.464948167675175e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.0002723314601214468,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00012185592809896466,
+      "contact_area_proxy_range_mm2": [
+        120.88888888888827,
+        1423.9999999999927
+      ],
+      "bolt_tension_range_N": [
+        3995.84228515625,
+        6630.40283203125
+      ],
+      "max_gap_mm": 0.03813157603144646,
+      "max_U_mm": 0.039918188375425635,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 33.45063033699989,
+      "maximum_closed_path_stress_difference_MPa": 0.00026702880859375,
+      "observation_z_mm": 8,
+      "observation_role": "result-informed additional exterior bending response at same xy points",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h1_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 1.0,
+      "endpoints": 65,
+      "solid_elements": 30720,
+      "fixed_material_points": 45,
+      "Dmax_m5": 5.949802493148058e-11,
+      "critical_material_id": 2,
+      "critical_xyz_mm": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "nearcritical_1percent_ids": [
+        2
+      ],
+      "envelope_D5": 6.821701766352923e-13,
+      "envelope_to_fixedmax_ratio": 0.011465425573721088,
+      "instantaneous_controlling_identities": 6,
+      "instantaneous_identity_switches": 12,
+      "prefix_critical_identities_excluding_zero_start": 3,
+      "preload_max_relative_error": 0.0,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 4.388487375210637e-09,
+      "max_moment_imbalance_scaled": 9.916924910240425e-06,
+      "max_bolt_contact_imbalance_scaled": 2.521862241337658e-06,
+      "max_penetration_mm": 3.496552744763903e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.00027204358571704976,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00013875972430462256,
+      "contact_area_proxy_range_mm2": [
+        98.0,
+        1371.0
+      ],
+      "bolt_tension_range_N": [
+        3995.850341796875,
+        6632.228271484375
+      ],
+      "max_gap_mm": 0.03848855569958687,
+      "max_U_mm": 0.04011729281797345,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 0.9350401256233454,
+      "maximum_closed_path_stress_difference_MPa": 0.00010851025581359863,
+      "observation_z_mm": 4,
+      "observation_role": "prescribed mid-plane membrane response",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "formal_h1_n65",
+      "geometry": "same idealized two-bolt specimen",
+      "h_mm": 1.0,
+      "endpoints": 65,
+      "solid_elements": 30720,
+      "fixed_material_points": 45,
+      "Dmax_m5": 0.004342400770365749,
+      "critical_material_id": 79,
+      "critical_xyz_mm": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "nearcritical_1percent_ids": [
+        79
+      ],
+      "envelope_D5": 1.2752083467676763e-07,
+      "envelope_to_fixedmax_ratio": 2.936643608462396e-05,
+      "instantaneous_controlling_identities": 5,
+      "instantaneous_identity_switches": 11,
+      "prefix_critical_identities_excluding_zero_start": 4,
+      "preload_max_relative_error": 0.0,
+      "locked_U1_max_change_mm": 0.0,
+      "max_force_imbalance_scaled": 4.388487375210637e-09,
+      "max_moment_imbalance_scaled": 9.916924910240425e-06,
+      "max_bolt_contact_imbalance_scaled": 2.521862241337658e-06,
+      "max_penetration_mm": 3.496552744763903e-05,
+      "min_CPRESS_MPa": 0.0,
+      "maximum_ALLAE": 0.0,
+      "maximum_ALLSD": 0.0,
+      "max_ETOTAL_over_max_ALLSE": 0.00027204358571704976,
+      "max_abs_ALLCCDW_over_max_ALLSE": 0.00013875972430462256,
+      "contact_area_proxy_range_mm2": [
+        98.0,
+        1371.0
+      ],
+      "bolt_tension_range_N": [
+        3995.850341796875,
+        6632.228271484375
+      ],
+      "max_gap_mm": 0.03848855569958687,
+      "max_U_mm": 0.04011729281797345,
+      "response_states": 68,
+      "largest_fixed_history_range_MPa": 33.69361925125122,
+      "maximum_closed_path_stress_difference_MPa": 0.0002618134021759033,
+      "observation_z_mm": 8,
+      "observation_role": "result-informed additional exterior bending response at same xy points",
+      "acceptance_checks": {
+        "preload": true,
+        "lock": true,
+        "global_force": true,
+        "global_moment": true,
+        "bolt_contact": true,
+        "penetration": true,
+        "no_tensile_contact": true,
+        "energy": true,
+        "no_artificial_stabilization": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "discretization_comparisons": [
+    {
+      "kind": "mesh",
+      "observation_z_mm": 4,
+      "a": "formal_h4_n65",
+      "b": "formal_h2_n65",
+      "Dmax_relative_difference": 0.723166746611422,
+      "threshold": 0.1,
+      "passed": false,
+      "critical_a": 2,
+      "critical_b": 2,
+      "critical_xyz_a": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "critical_xyz_b": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.723166746611422,
+      "common_time_max_stress_difference_MPa": 0.7583594173192976,
+      "history_range_MPa": 1.3672370240092278
+    },
+    {
+      "kind": "mesh",
+      "observation_z_mm": 8,
+      "a": "formal_h4_n65",
+      "b": "formal_h2_n65",
+      "Dmax_relative_difference": 0.19276598415105187,
+      "threshold": 0.1,
+      "passed": false,
+      "critical_a": 79,
+      "critical_b": 79,
+      "critical_xyz_a": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "critical_xyz_b": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.19276598415105187,
+      "common_time_max_stress_difference_MPa": 6.604575626552105,
+      "history_range_MPa": 32.955702513456345
+    },
+    {
+      "kind": "time",
+      "observation_z_mm": 4,
+      "a": "formal_h2_n65",
+      "b": "formal_h2_n129",
+      "Dmax_relative_difference": 0.006449822630116958,
+      "threshold": 0.05,
+      "passed": true,
+      "critical_a": 2,
+      "critical_b": 2,
+      "critical_xyz_a": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "critical_xyz_b": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.006449822630116958,
+      "common_time_max_stress_difference_MPa": 0.00032007484696810334,
+      "history_range_MPa": 1.3689673021435738
+    },
+    {
+      "kind": "time",
+      "observation_z_mm": 8,
+      "a": "formal_h2_n65",
+      "b": "formal_h2_n129",
+      "Dmax_relative_difference": 0.007706164629396328,
+      "threshold": 0.05,
+      "passed": true,
+      "critical_a": 79,
+      "critical_b": 79,
+      "critical_xyz_a": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "critical_xyz_b": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.007706164629396328,
+      "common_time_max_stress_difference_MPa": 0.001241058111190796,
+      "history_range_MPa": 33.006669729948044
+    },
+    {
+      "kind": "mesh",
+      "observation_z_mm": 4,
+      "a": "formal_h2_n65",
+      "b": "formal_h4d3_n65",
+      "Dmax_relative_difference": 1.7832756529267764,
+      "threshold": 0.1,
+      "passed": false,
+      "critical_a": 2,
+      "critical_b": 2,
+      "critical_xyz_a": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "critical_xyz_b": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 1.7832756529267764,
+      "common_time_max_stress_difference_MPa": 0.24109681881964207,
+      "history_range_MPa": 1.1149872075766325
+    },
+    {
+      "kind": "mesh",
+      "observation_z_mm": 8,
+      "a": "formal_h2_n65",
+      "b": "formal_h4d3_n65",
+      "Dmax_relative_difference": 0.07182126982671296,
+      "threshold": 0.1,
+      "passed": true,
+      "critical_a": 79,
+      "critical_b": 79,
+      "critical_xyz_a": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "critical_xyz_b": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.07182126982671296,
+      "common_time_max_stress_difference_MPa": 1.9137117862701452,
+      "history_range_MPa": 33.45063033699989
+    },
+    {
+      "kind": "mesh",
+      "observation_z_mm": 4,
+      "a": "formal_h4d3_n65",
+      "b": "formal_h1_n65",
+      "Dmax_relative_difference": 1.4130541779736596,
+      "threshold": 0.1,
+      "passed": false,
+      "critical_a": 2,
+      "critical_b": 2,
+      "critical_xyz_a": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "critical_xyz_b": [
+        -24.0,
+        -12.0,
+        4.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 1.4130541779736596,
+      "common_time_max_stress_difference_MPa": 0.1768468674272299,
+      "history_range_MPa": 0.9350401256233454
+    },
+    {
+      "kind": "mesh",
+      "observation_z_mm": 8,
+      "a": "formal_h4d3_n65",
+      "b": "formal_h1_n65",
+      "Dmax_relative_difference": 0.0355419321728075,
+      "threshold": 0.1,
+      "passed": true,
+      "critical_a": 79,
+      "critical_b": 79,
+      "critical_xyz_a": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "critical_xyz_b": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "maximum_pointwise_D_scaled_difference": 0.0355419321728075,
+      "common_time_max_stress_difference_MPa": 0.6095796823501569,
+      "history_range_MPa": 33.69361925125122
+    }
+  ],
+  "scope": "Preloaded two-bolt continuum connection under one prescribed nonproportional loading path. Fixed material observations use solid-plate S11. Beam axial forces are reported separately."
+}

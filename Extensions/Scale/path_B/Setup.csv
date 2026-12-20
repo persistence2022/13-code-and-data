@@ -1,0 +1,2 @@
+nx,ny,dofs,N,calibration_states,assembly_s,training_s,fitting_s,ridge,max_train_residual_N,patch_error
+192,24,9649,65,27,0.5565471,2.1493645,0.8653026,1,1.45519152283669e-10,1.40512601554121e-16

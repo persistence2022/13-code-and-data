@@ -1,0 +1,20 @@
+{
+  "nodes": 585,
+  "elements": 512,
+  "free_dofs": 1169,
+  "contact_nodes": 65,
+  "stress_observations": 95,
+  "load_resultants": [
+    1,
+    0,
+    -1.0061396160665481E-16
+  ],
+  "load_moments_Nmm_per_N": [
+    0,
+    21.34375,
+    -3.3306690738754696E-16
+  ],
+  "preload_displacement_minimum_mm": -0.00042468682664655743,
+  "preload_displacement_maximum_mm": 0.00019673045243081329,
+  "maximum_dual_stress_factor": 62.104552229069206
+}

@@ -1,0 +1,179 @@
+file,column,unit,definition
+Data/S3_Calibration_Inputs.csv,operator_id,label,Specified known mechanical operator.
+Data/S3_Calibration_Inputs.csv,calibration_index,integer,One-based row in the 27-state operator calibration grid.
+Data/S3_Calibration_Inputs.csv,q1_N,N,Axial generalized load.
+Data/S3_Calibration_Inputs.csv,q2_N,N,First bending moment divided by reference radius.
+Data/S3_Calibration_Inputs.csv,q3_N,N,Second bending moment divided by reference radius.
+Data/S3_Path_Parameters.csv,operator_id,label,Specified known mechanical operator.
+Data/S3_Path_Parameters.csv,path_id,label,Prescribed loading-path identifier.
+Data/S3_Path_Parameters.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S3_Path_Parameters.csv,replicate,integer,Realization index within an operator and nominal class.
+Data/S3_Path_Parameters.csv,phase_1_rad,rad,Stored generating phase with the indicated index; exact resulting loads are in S3_Principal_Path_Inputs.csv.
+Data/S3_Path_Parameters.csv,phase_2_rad,rad,Stored generating phase with the indicated index; exact resulting loads are in S3_Principal_Path_Inputs.csv.
+Data/S3_Path_Parameters.csv,phase_3_rad,rad,Stored generating phase with the indicated index; exact resulting loads are in S3_Principal_Path_Inputs.csv.
+Data/S3_Path_Parameters.csv,phase_4_rad,rad,Stored generating phase with the indicated index; exact resulting loads are in S3_Principal_Path_Inputs.csv.
+Data/S3_Path_Parameters.csv,factor_1,dimensionless,Stored generating factor with the indicated index; exact resulting loads are supplied separately.
+Data/S3_Path_Parameters.csv,factor_2,dimensionless,Stored generating factor with the indicated index; exact resulting loads are supplied separately.
+Data/S3_Path_Parameters.csv,factor_3,dimensionless,Stored generating factor with the indicated index; exact resulting loads are supplied separately.
+Data/S3_Principal_Path_Inputs.csv,operator_id,label,Specified known mechanical operator.
+Data/S3_Principal_Path_Inputs.csv,path_id,label,Prescribed loading-path identifier.
+Data/S3_Principal_Path_Inputs.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S3_Principal_Path_Inputs.csv,replicate,integer,Realization index within an operator and nominal class.
+Data/S3_Principal_Path_Inputs.csv,endpoint_index,integer,One-based stored endpoint; index 33 duplicates index 1.
+Data/S3_Principal_Path_Inputs.csv,path_parameter_radians,rad,Prescribed parameter from zero through 2*pi.
+Data/S3_Principal_Path_Inputs.csv,q1_N,N,Axial generalized load.
+Data/S3_Principal_Path_Inputs.csv,q2_N,N,First bending moment divided by reference radius.
+Data/S3_Principal_Path_Inputs.csv,q3_N,N,Second bending moment divided by reference radius.
+Data/S3_Principal_Path_Inputs.csv,duplicate_closing_endpoint,0/1,One only for the repeated endpoint 33.
+Data/S4_All_Suppression_Conditions.csv,operator_id,label,Specified known mechanical operator.
+Data/S4_All_Suppression_Conditions.csv,phase_degrees,degree,Phase of the second bending harmonic.
+Data/S4_All_Suppression_Conditions.csv,amplitude,dimensionless,Multiplier applied once to every component of the base harmonic load.
+Data/S4_All_Suppression_Conditions.csv,exponent,integer,"Range-power exponent, three or five."
+Data/S4_All_Suppression_Conditions.csv,counting_convention,label,finite fixed-origin block or periodic extremum-origin cycle.
+Data/S4_All_Suppression_Conditions.csv,unilateral_Dmax,dimensionless,Unilateral maximum under the row counting convention and exponent.
+Data/S4_All_Suppression_Conditions.csv,closed_Dmax,dimensionless,Fully compressed maximum under the same convention and exponent.
+Data/S4_All_Suppression_Conditions.csv,ratio,dimensionless,unilateral_Dmax divided by closed_Dmax.
+Data/S4_Grid_Extreme_Coordinates.csv,quantity,column name,Quantity whose extremum selects this full condition row.
+Data/S4_Grid_Extreme_Coordinates.csv,extremum,label,Minimum or maximum over the operator/exponent sampled grid.
+Data/S4_Grid_Extreme_Coordinates.csv,operator_id,label,Specified known mechanical operator.
+Data/S4_Grid_Extreme_Coordinates.csv,phase_degrees,degree,Phase of the second bending harmonic.
+Data/S4_Grid_Extreme_Coordinates.csv,amplitude,dimensionless,Multiplier applied once to every component of the base harmonic load.
+Data/S4_Grid_Extreme_Coordinates.csv,exponent,integer,"Range-power exponent, three or five."
+Data/S4_Grid_Extreme_Coordinates.csv,finite_Dmax,dimensionless,Maximum unilateral material demand under fixed-start finite counting.
+Data/S4_Grid_Extreme_Coordinates.csv,finite_closed_Dmax,dimensionless,Maximum fully compressed-model demand under finite counting.
+Data/S4_Grid_Extreme_Coordinates.csv,finite_amplification,dimensionless,finite_Dmax divided by finite_closed_Dmax.
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_Dmax,dimensionless,Maximum unilateral material demand under periodic counting.
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_closed_Dmax,dimensionless,Maximum fully compressed-model demand under periodic counting.
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_amplification,dimensionless,periodic_Dmax divided by periodic_closed_Dmax.
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_to_finite,dimensionless,periodic_Dmax divided by finite_Dmax.
+Data/S4_Grid_Extreme_Coordinates.csv,finite_material,integer,"First maximizing material index under finite counting, from 1 to 384."
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_material,integer,"First maximizing material index under periodic counting, from 1 to 384."
+Data/S4_Grid_Extreme_Coordinates.csv,finite_bolt,integer,"Bolt identity of finite_material, from 1 to 8."
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_bolt,integer,"Bolt identity of periodic_material, from 1 to 8."
+Data/S4_Grid_Extreme_Coordinates.csv,controller_sets_disjoint,boolean,Finite and periodic near-maximum material sets have empty intersection; tolerance 5e-11 relative to each maximum.
+Data/S4_Grid_Extreme_Coordinates.csv,finite_closed_selection_loss,dimensionless,One minus unilateral demand at the finite closed-model selected material divided by the unilateral finite maximum.
+Data/S4_Grid_Extreme_Coordinates.csv,periodic_closed_selection_loss,dimensionless,Same location-loss definition using consistently periodic counting.
+Data/S4_Grid_Extreme_Coordinates.csv,released_fraction,dimensionless,Count of u-g>1e-10 mm divided by 8 channels times 32 unique endpoints.
+Data/S4_Grid_Extreme_Coordinates.csv,first_release,dimensionless,First closed-branch admissibility amplitude computed from g_i/v_ti for positive v_ti.
+Data/S4_Phase_Counting_Outcomes.csv,operator_id,label,Specified known mechanical operator.
+Data/S4_Phase_Counting_Outcomes.csv,phase_degrees,degree,Phase of the second bending harmonic.
+Data/S4_Phase_Counting_Outcomes.csv,amplitude,dimensionless,Multiplier applied once to every component of the base harmonic load.
+Data/S4_Phase_Counting_Outcomes.csv,exponent,integer,"Range-power exponent, three or five."
+Data/S4_Phase_Counting_Outcomes.csv,finite_Dmax,dimensionless,Maximum unilateral material demand under fixed-start finite counting.
+Data/S4_Phase_Counting_Outcomes.csv,finite_closed_Dmax,dimensionless,Maximum fully compressed-model demand under finite counting.
+Data/S4_Phase_Counting_Outcomes.csv,finite_amplification,dimensionless,finite_Dmax divided by finite_closed_Dmax.
+Data/S4_Phase_Counting_Outcomes.csv,periodic_Dmax,dimensionless,Maximum unilateral material demand under periodic counting.
+Data/S4_Phase_Counting_Outcomes.csv,periodic_closed_Dmax,dimensionless,Maximum fully compressed-model demand under periodic counting.
+Data/S4_Phase_Counting_Outcomes.csv,periodic_amplification,dimensionless,periodic_Dmax divided by periodic_closed_Dmax.
+Data/S4_Phase_Counting_Outcomes.csv,periodic_to_finite,dimensionless,periodic_Dmax divided by finite_Dmax.
+Data/S4_Phase_Counting_Outcomes.csv,finite_material,integer,"First maximizing material index under finite counting, from 1 to 384."
+Data/S4_Phase_Counting_Outcomes.csv,periodic_material,integer,"First maximizing material index under periodic counting, from 1 to 384."
+Data/S4_Phase_Counting_Outcomes.csv,finite_bolt,integer,"Bolt identity of finite_material, from 1 to 8."
+Data/S4_Phase_Counting_Outcomes.csv,periodic_bolt,integer,"Bolt identity of periodic_material, from 1 to 8."
+Data/S4_Phase_Counting_Outcomes.csv,controller_sets_disjoint,boolean,Finite and periodic near-maximum material sets have empty intersection; tolerance 5e-11 relative to each maximum.
+Data/S4_Phase_Counting_Outcomes.csv,finite_closed_selection_loss,dimensionless,One minus unilateral demand at the finite closed-model selected material divided by the unilateral finite maximum.
+Data/S4_Phase_Counting_Outcomes.csv,periodic_closed_selection_loss,dimensionless,Same location-loss definition using consistently periodic counting.
+Data/S4_Phase_Counting_Outcomes.csv,released_fraction,dimensionless,Count of u-g>1e-10 mm divided by 8 channels times 32 unique endpoints.
+Data/S4_Phase_Counting_Outcomes.csv,first_release,dimensionless,First closed-branch admissibility amplitude computed from g_i/v_ti for positive v_ti.
+Data/S5_All_Checkpoints.csv,operator_id,label,Specified known mechanical operator.
+Data/S5_All_Checkpoints.csv,path_id,label,Prescribed loading-path identifier.
+Data/S5_All_Checkpoints.csv,policy,label,"uniform, residual, or goal; all use the same stopping and correction rules."
+Data/S5_All_Checkpoints.csv,queries,count,Number of unique acquired equilibrium states.
+Data/S5_All_Checkpoints.csv,strict_material_fraction,dimensionless,Fraction of 384 materials with an accepted strict interval counting trace.
+Data/S5_All_Checkpoints.csv,m3_maximum_lower,dimensionless,Exponent 3: Maximum of all material lower bounds at this checkpoint.
+Data/S5_All_Checkpoints.csv,m3_maximum_upper,dimensionless,Exponent 3: Maximum of all material upper bounds at this checkpoint.
+Data/S5_All_Checkpoints.csv,m3_relative_width,dimensionless,Exponent 3: Twice maximum-demand interval width divided by the sum of its bounds.
+Data/S5_All_Checkpoints.csv,m3_selection_loss_bound,dimensionless,Exponent 3: Certified selected-material relative demand-loss upper bound.
+Data/S5_All_Checkpoints.csv,m3_accepted,boolean,Exponent 3: Joint width<=0.10 and selection_loss_bound<=0.05.
+Data/S5_All_Checkpoints.csv,m3_selected_material,integer,Exponent 3: First material attaining the maximum predicted demand at this exponent.
+Data/S5_All_Checkpoints.csv,m5_maximum_lower,dimensionless,Exponent 5: Maximum of all material lower bounds at this checkpoint.
+Data/S5_All_Checkpoints.csv,m5_maximum_upper,dimensionless,Exponent 5: Maximum of all material upper bounds at this checkpoint.
+Data/S5_All_Checkpoints.csv,m5_relative_width,dimensionless,Exponent 5: Twice maximum-demand interval width divided by the sum of its bounds.
+Data/S5_All_Checkpoints.csv,m5_selection_loss_bound,dimensionless,Exponent 5: Certified selected-material relative demand-loss upper bound.
+Data/S5_All_Checkpoints.csv,m5_accepted,boolean,Exponent 5: Joint width<=0.10 and selection_loss_bound<=0.05.
+Data/S5_All_Checkpoints.csv,m5_selected_material,integer,Exponent 5: First material attaining the maximum predicted demand at this exponent.
+Data/S5_All_Checkpoints.csv,new_query_index,integer,Acquired one-based path index; zero at the initial checkpoint.
+Data/S5_All_Terminal_Results.csv,operator_id,label,Specified known mechanical operator.
+Data/S5_All_Terminal_Results.csv,path_id,label,Prescribed loading-path identifier.
+Data/S5_All_Terminal_Results.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S5_All_Terminal_Results.csv,policy,label,"uniform, residual, or goal; all use the same stopping and correction rules."
+Data/S5_All_Terminal_Results.csv,alpha,dimensionless,Endpoint influence strength; zero for comparators and eight for the principal goal-aware policy.
+Data/S5_All_Terminal_Results.csv,queries,count,Number of unique acquired equilibrium states.
+Data/S5_All_Terminal_Results.csv,checkpoints,count,Initial certificate plus one after every query.
+Data/S5_All_Terminal_Results.csv,residual_states,count,33 times the number of checkpoints.
+Data/S5_All_Terminal_Results.csv,full_fallback,0/1,One when all 32 queryable states are acquired; not an acceptance flag.
+Data/S5_All_Terminal_Results.csv,m5_Dmax_reference,dimensionless,Exponent 5: Computed complete-reference maximum demand.
+Data/S5_All_Terminal_Results.csv,m5_Dmax_prediction,dimensionless,Exponent 5: Predicted maximum demand at the terminal state.
+Data/S5_All_Terminal_Results.csv,m5_absolute_log_error,dimensionless,Exponent 5: Absolute natural logarithm of predicted/reference maximum demand.
+Data/S5_All_Terminal_Results.csv,m5_Dmax_lower,dimensionless,Exponent 5: Maximum of all material lower bounds.
+Data/S5_All_Terminal_Results.csv,m5_Dmax_upper,dimensionless,Exponent 5: Maximum of all material upper bounds.
+Data/S5_All_Terminal_Results.csv,m5_width,dimensionless,Exponent 5: Twice the maximum-demand interval width divided by the sum of its bounds; zero for an all-zero interval.
+Data/S5_All_Terminal_Results.csv,m5_regret_upper,dimensionless,Exponent 5: Certified upper bound on relative demand loss at the predicted selected material.
+Data/S5_All_Terminal_Results.csv,m5_actual_regret,dimensionless,Exponent 5: Realized relative demand loss at the selected material using computed references.
+Data/S5_All_Terminal_Results.csv,m5_demand_interval_violations,count,Exponent 5: Number of material demand-enclosure violations under the stated floating-point allowance.
+Data/S5_All_Terminal_Results.csv,stress_bound_violations,count,Material-time stress errors exceeding prediction plus reference residual radii and the numerical guard.
+Data/S5_All_Terminal_Results.csv,m3_actual_regret,dimensionless,Exponent 3: Realized relative demand loss at the selected material using computed references.
+Data/S5_All_Terminal_Results.csv,m3_width,dimensionless,Exponent 3: Twice the maximum-demand interval width divided by the sum of its bounds; zero for an all-zero interval.
+Data/S5_All_Terminal_Results.csv,m3_regret_upper,dimensionless,Exponent 3: Certified upper bound on relative demand loss at the predicted selected material.
+Data/S5_All_Terminal_Results.csv,m3_interval_violations,count,Exponent 3: Number of material demand-enclosure violations under the stated floating-point allowance.
+Data/S5_All_Terminal_Results.csv,accepted,0/1,Joint fifth-power width and selection-loss criterion met.
+Data/S5_All_Terminal_Results.csv,minimum_contacts,count,Minimum number of compressed channels across reference endpoints.
+Data/S5_All_Terminal_Results.csv,maximum_contacts,count,Maximum number of compressed channels across reference endpoints.
+Data/S5_All_Terminal_Results.csv,distinct_contact_masks,count,Distinct reference masks u<g; used after allocation for description.
+Data/S5_Query_Comparisons.csv,operator_id,label,Specified known mechanical operator.
+Data/S5_Query_Comparisons.csv,path_id,label,Prescribed loading-path identifier.
+Data/S5_Query_Comparisons.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S5_Query_Comparisons.csv,uniform_queries,count,Uniform-policy stopping queries for this path.
+Data/S5_Query_Comparisons.csv,residual_queries,count,Residual-priority stopping queries for this path.
+Data/S5_Query_Comparisons.csv,goal_queries,count,Goal-aware stopping queries for this path.
+Data/S5_Query_Comparisons.csv,queries_saved_vs_residual,count,Residual count minus goal-aware count; negative denotes a query loss.
+Data/S5_Query_Comparisons.csv,relative_saving_vs_residual,dimensionless,One minus goal-aware count divided by residual count.
+Data/S5_Query_Comparisons.csv,reference_contact_masks,count,Distinct reference contact masks; not an acquisition feature.
+Data/S5_Query_Losses.csv,operator_id,label,Specified known mechanical operator.
+Data/S5_Query_Losses.csv,path_id,label,Prescribed loading-path identifier.
+Data/S5_Query_Losses.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S5_Query_Losses.csv,uniform_queries,count,Uniform-policy stopping queries for this path.
+Data/S5_Query_Losses.csv,residual_queries,count,Residual-priority stopping queries for this path.
+Data/S5_Query_Losses.csv,goal_queries,count,Goal-aware stopping queries for this path.
+Data/S5_Query_Losses.csv,queries_saved_vs_residual,count,Residual count minus goal-aware count; negative denotes a query loss.
+Data/S5_Query_Losses.csv,relative_saving_vs_residual,dimensionless,One minus goal-aware count divided by residual count.
+Data/S5_Query_Losses.csv,reference_contact_masks,count,Distinct reference contact masks; not an acquisition feature.
+Data/S5_Query_Strata.csv,grouping,label,operator_id or design_cell grouping.
+Data/S5_Query_Strata.csv,group,label,Value of the grouping variable.
+Data/S5_Query_Strata.csv,paths,count,Number of paired prescribed paths in the group.
+Data/S5_Query_Strata.csv,uniform_mean,count,Arithmetic mean uniform stopping-query count.
+Data/S5_Query_Strata.csv,residual_mean,count,Arithmetic mean residual stopping-query count.
+Data/S5_Query_Strata.csv,goal_mean,count,Arithmetic mean goal-aware stopping-query count.
+Data/S5_Query_Strata.csv,reduction_in_mean_queries,dimensionless,One minus goal-aware mean query count divided by residual mean count.
+Data/S5_Query_Strata.csv,wins,count,Paths with fewer goal-aware than residual queries.
+Data/S5_Query_Strata.csv,ties,count,Paths with equal goal-aware and residual query counts.
+Data/S5_Query_Strata.csv,losses,count,Paths with more goal-aware than residual queries.
+Data/S5_Secondary_Exponent_Unaccepted.csv,operator_id,label,Specified known mechanical operator.
+Data/S5_Secondary_Exponent_Unaccepted.csv,path_id,label,Prescribed loading-path identifier.
+Data/S5_Secondary_Exponent_Unaccepted.csv,design_cell,label,Nominal low/high load and proportional/nonproportional input class.
+Data/S5_Secondary_Exponent_Unaccepted.csv,policy,label,"uniform, residual, or goal; all use the same stopping and correction rules."
+Data/S5_Secondary_Exponent_Unaccepted.csv,alpha,dimensionless,Endpoint influence strength; zero for comparators and eight for the principal goal-aware policy.
+Data/S5_Secondary_Exponent_Unaccepted.csv,queries,count,Number of unique acquired equilibrium states.
+Data/S5_Secondary_Exponent_Unaccepted.csv,checkpoints,count,Initial certificate plus one after every query.
+Data/S5_Secondary_Exponent_Unaccepted.csv,residual_states,count,33 times the number of checkpoints.
+Data/S5_Secondary_Exponent_Unaccepted.csv,full_fallback,0/1,One when all 32 queryable states are acquired; not an acceptance flag.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_Dmax_reference,dimensionless,Exponent 5: Computed complete-reference maximum demand.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_Dmax_prediction,dimensionless,Exponent 5: Predicted maximum demand at the terminal state.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_absolute_log_error,dimensionless,Exponent 5: Absolute natural logarithm of predicted/reference maximum demand.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_Dmax_lower,dimensionless,Exponent 5: Maximum of all material lower bounds.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_Dmax_upper,dimensionless,Exponent 5: Maximum of all material upper bounds.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_width,dimensionless,Exponent 5: Twice the maximum-demand interval width divided by the sum of its bounds; zero for an all-zero interval.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_regret_upper,dimensionless,Exponent 5: Certified upper bound on relative demand loss at the predicted selected material.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_actual_regret,dimensionless,Exponent 5: Realized relative demand loss at the selected material using computed references.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m5_demand_interval_violations,count,Exponent 5: Number of material demand-enclosure violations under the stated floating-point allowance.
+Data/S5_Secondary_Exponent_Unaccepted.csv,stress_bound_violations,count,Material-time stress errors exceeding prediction plus reference residual radii and the numerical guard.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_actual_regret,dimensionless,Exponent 3: Realized relative demand loss at the selected material using computed references.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_width,dimensionless,Exponent 3: Twice the maximum-demand interval width divided by the sum of its bounds; zero for an all-zero interval.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_regret_upper,dimensionless,Exponent 3: Certified upper bound on relative demand loss at the predicted selected material.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_interval_violations,count,Exponent 3: Number of material demand-enclosure violations under the stated floating-point allowance.
+Data/S5_Secondary_Exponent_Unaccepted.csv,accepted,0/1,Joint fifth-power width and selection-loss criterion met.
+Data/S5_Secondary_Exponent_Unaccepted.csv,minimum_contacts,count,Minimum number of compressed channels across reference endpoints.
+Data/S5_Secondary_Exponent_Unaccepted.csv,maximum_contacts,count,Maximum number of compressed channels across reference endpoints.
+Data/S5_Secondary_Exponent_Unaccepted.csv,distinct_contact_masks,count,Distinct reference masks u<g; used after allocation for description.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_width_pass,boolean,Exponent 3: Width no greater than 0.10.
+Data/S5_Secondary_Exponent_Unaccepted.csv,m3_location_pass,boolean,Exponent 3: Certified selection-loss bound no greater than 0.05.

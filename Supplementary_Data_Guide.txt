@@ -1,0 +1,78 @@
+SCIENTIFIC DATA AND COMPUTATION GUIDE
+
+Section, table and figure numbers in this guide identify local calculations. Use Figure_map.csv for the correspondence with article figures.
+
+The numerical results come from prescribed mechanical operators, ordered loads and idealized finite-element models. Each stress history follows one fixed observation. A material index identifies an observation of a discrete operator. A physical coordinate and layer identify an observation of the two-plate connection. Path, operator, mesh, normal law, exponent and counting convention distinguish related results. Repeated samples and parameter cells belong to the underlying calculation.
+
+All paths below are relative to the folder containing this guide. The numerical entry is Code_and_Data/run_research.m. The accompanying Code_and_Data/README.txt describes the executable settings and optional timing routines.
+
+ENVIRONMENT AND OUTPUTS
+
+The reported numerical environment used MATLAB R2024b, Signal Processing Toolbox 24.2, Python 3.12.14, NumPy 2.3.5 and pandas 3.0.1 on Windows 11. The timing measurements used two computational threads on an Intel Core i9-14900KF with 32 GiB memory. The figure workflow also uses pypdf. Abaqus/Standard 2025 and its Python environment are required for new nonlinear two-plate solves and field extraction. The flange strip is assembled and solved in MATLAB.
+
+Start MATLAB in Code_and_Data and select the intended Python interpreter with RESEARCH_PYTHON. The active MATLAB executable is used unless RESEARCH_MATLAB specifies another installation. Set RESEARCH_ABAQUS for a new continuum solve. Equivalent executable settings are available in research_config.json. Set RESEARCH_OUTPUT_ROOT to a separate writable directory or use the default results directory. Reference arrays stay in reference_data. Cache reuse requires matching inputs, source, configuration, reference data and output contents. A matching interrupted decision computation resumes incomplete cases.
+
+MATLAB OPERATIONS
+
+run_research('verify')
+Use independent Python calculations to check the supplied numerical results. These checks include the 72 decision paths and 5,439 checkpoints, 34 event families, 216 phase-amplitude conditions across 72 operator-phase combinations, finite-element strip operators and decisions, 720 fixed-coordinate histories and 1,575 common-layer histories. Verification uses existing numerical inputs and fields.
+
+run_research('reproduce','decision')
+Solve 162 calibration equilibria, fit six load-hinge maps and evaluate all 72 paths with three policies. Complete reference histories follow the decisions.
+
+run_research('compute','decision')
+Reuse matching numerical results or complete missing calculations.
+
+run_research('reproduce','mechanism')
+Recompute the contact, counting and material partitions for 34 amplitude families.
+
+run_research('reproduce','parameter')
+Recompute all 4,392 phase-amplitude conditions with finite and periodic counting.
+
+run_research('reproduce','engineering')
+Recompute the raw-hinge and learned-contact studies on the plane-stress strip, including the predictor comparisons, tolerances and mesh family.
+
+run_research('reproduce','continuum')
+Calculate demands, normal-law comparisons, range and spectrum effects and thickness projections from the supplied fields.
+
+run_research('fe_inputs','continuum')
+Rebuild the eight two-plate input decks with Python and compare them with the supplied decks.
+
+run_research('fe_compute','continuum')
+Run eight new Abaqus continuum solutions and extract their fields. Each job requests two CPUs and 2,048 MB.
+
+run_research('figures')
+Generate editable figures and vector exports. The MATLAB programs in Publication_Figures read numerical arrays in Code_and_Data/reference_data. Certification/Plots/plots.py draws the graphical abstract.
+
+SCIENTIFIC INPUTS AND TABULAR OUTPUTS
+
+Sections S1 and S2
+Code_and_Data/models/mechanism/code contains the event algorithms. The family-specific MAT files in Code_and_Data/reference_data/mechanism/results contain the material partitions, envelopes, persistent tie sets and strict exchanges. The corresponding JSON arrays are in Code_and_Data/reference_data/mechanism/cases. Data/S2_Family_Comparison.csv gives the 34 partitions. Data/S2_Controlling_Sets.csv preserves controller sequences including ties. Data/S2_O4P10_Events.csv resolves the worked example. Data/S2_Data_Dictionary.csv defines these fields.
+
+Section S3
+Code_and_Data/model_data/decision contains study_inputs.json and development_inputs.json. In each operator, K is the structural stiffness, kc the contact stiffness, p the preload, gap the offset, B the load matrix, C the stress map, S0 the stress offset, identity the material map and Cdual the stress dual factors. Stiffness is in N/mm, force in N, displacement in mm and stress in MPa. Data/S3_Calibration_Inputs.csv contains the 162 calibration loads. Data/S3_Principal_Path_Inputs.csv preserves all 2,376 ordered path endpoints, including the closing duplicates. Data/S3_Path_Parameters.csv gives four phases and three factors per path. Data/S3_S5_Data_Dictionary.csv specifies the fields and units in Sections S3 to S5. For the eight-query comparison, run python Development_Analysis.py from Results to recalculate the statistics in Development_Outcome.json from Development_Comparison.csv.
+
+Section S4
+Code_and_Data/model_data/parameter/phase_amplitude_inputs.json defines the two operators and harmonic loads. Data/S4_Phase_Counting_Outcomes.csv contains 8,784 rows keyed by operator, phase, amplitude and exponent. The finite and periodic columns share the same mechanical states. Data/S4_Grid_Extreme_Coordinates.csv gives the coordinates and demand pairs behind each extreme ratio. Data/S4_All_Suppression_Conditions.csv lists unilateral-to-compressed ratios below the stated threshold.
+
+Section S5
+Data/S5_All_Terminal_Results.csv gives the 216 terminal outcomes. The accepted field refers to the fifth-power criterion. The full_fallback indicator records acquisition of all 32 states. Data/S5_All_Checkpoints.csv includes the initial prediction with new_query_index equal to zero and every subsequent update. The strict_material_fraction field measures the fraction of 384 materials with a certified local trace. Data/S5_Query_Comparisons.csv pairs the three query counts by path. Data/S5_Query_Losses.csv identifies the three increases against residual priority. Data/S5_Query_Strata.csv gives operator and load-class summaries. Data/S5_Secondary_Exponent_Unaccepted.csv separates the width and loss criteria for third-power transfer. Code_and_Data/reference_data/decision/histories contains the displacements, residual norms, pointwise demands, interval arrays, selections and ordered queries.
+
+Section S6
+Code_and_Data/models/decision contains rainflow_short.m and count_current_demand.m. Analysis_Code/verify_rainflow_equivalence.m compares all five ordered cycle outputs with the MATLAB rainflow function. Analysis_Code/benchmark_rainflow.m uses a paired sequence of three sweeps. Its Smoke option selects one operator, one path and one pair. Code_and_Data/reference_data/decision contains paired_policy_timings.csv, paired_sweep_timings.csv, complete_cost_paths.csv and complete_cost_calibration.csv. Warmup, calibration and file output are separate from online timing.
+
+Sections S7 and S8
+Data/Continuum_Cases.csv maps the contact law, mesh spacing and endpoint count to the case directory. In Code_and_Data/reference_data/continuum/runs each case includes bridge.inp, model_manifest.json, fixed_material_stress.csv, response_summary.json, bolt_section_force.csv, contact_field.csv and energy.json. The thickness directory beside runs contains the seven native profiles. The results directory contains individual material demands, prefix identities, control_comparison.json, thickness_analysis.json and thickness_common_site_demand.csv.
+
+Code_and_Data/models/continuum contains build_bridge.py and prepare_control.py for the two normal laws. The unilateral input uses hard pressure-overclosure. The paired model prevents separation once contact is established. Both apply geometric nonlinearity throughout. The locking step holds the section adjustment fixed and removes the applied pretension force. The extraction programs extract_bridge.py and extract_thickness.py use the converged frame and element-nodal stresses. The analysis programs analyze_bridge.py, analyze_control.py and analyze_thickness.py reduce these fields. Data/Continuum_Mechanics.csv, Continuum_Layer_Demands.csv, Continuum_Discretization.csv and Continuum_Normal_Law_Pairs.csv summarize force transfer and refinement. The common-layer demands, thickness summaries and individual profile remainders are tabulated separately in Data.
+
+Section S9
+Code_and_Data/models/engineering/models contains the raw and contact studies. The matching subdirectories in Code_and_Data/reference_data/engineering contain operator arrays, material locations, history and policy outputs and mesh responses. The contact study uses policy_metrics.csv for the 54 combinations, ablation_metrics.csv for the predictor comparison and mesh_controller_retention.csv for the finest-mesh demand retained at each selected material. The timing instructions in Code_and_Data/README.txt distinguish one-time setup, linear correction, nonlinear queries and repeated certification.
+
+Sections S10 and S11
+
+The Budgets and Exchange calculations in Extensions provide Table S20 and
+Figures 19 and 20. Mesh provides the common-site demands for Figure S11.
+Scale provides the matched timings in Table S21 and Figure S12. The
+data dictionary in each folder specifies the comparison unit. The same
+loads recur across budgets, policies, transfer tests and spatial refinements.

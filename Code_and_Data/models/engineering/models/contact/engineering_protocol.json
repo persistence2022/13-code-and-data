@@ -1,0 +1,174 @@
+{
+  "study": "Certified finite history assessment of a preloaded plane stress flange strip",
+  "geometry_mm": {
+    "length": 64,
+    "height": 8,
+    "width": 32
+  },
+  "elasticity": {
+    "E_MPa": 210000,
+    "poisson": 0.3,
+    "plane_stress": true
+  },
+  "mesh_elements": [
+    64,
+    8
+  ],
+  "mesh_comparison_elements": [
+    [
+      32,
+      4
+    ],
+    [
+      64,
+      8
+    ],
+    [
+      96,
+      12
+    ]
+  ],
+  "bolt_x_mm": [
+    -16,
+    16
+  ],
+  "bolt_stiffness_N_per_mm": 100000,
+  "bolt_preload_N": 1000,
+  "bolt_area_mm2": 58,
+  "foundation_stiffness_N_per_mm3": 26250,
+  "stress_x_mm": [
+    -30.5,
+    -28.5,
+    -26.5,
+    -24.5,
+    -22.5,
+    -20.5,
+    -18.5,
+    -16.5,
+    -14.5,
+    -12.5,
+    -10.5,
+    -8.5,
+    -6.5,
+    -4.5,
+    -2.5,
+    -0.5,
+    1.5,
+    3.5,
+    5.5,
+    7.5,
+    9.5,
+    11.5,
+    13.5,
+    15.5,
+    17.5,
+    19.5,
+    21.5,
+    23.5,
+    25.5,
+    27.5,
+    29.5
+  ],
+  "stress_y_mm": [
+    1.5,
+    4.5,
+    6.5
+  ],
+  "calibration_halfwidth_N": [
+    2500,
+    1500,
+    1500
+  ],
+  "calibration_points": 27,
+  "ridge_candidates": [
+    1e-06,
+    0.0001,
+    0.01,
+    1,
+    100
+  ],
+  "hinge_quantiles": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "history_endpoints": [
+    65,
+    129
+  ],
+  "path_ids": [
+    "phase_coupled",
+    "harmonic_mixture",
+    "biased_cycle"
+  ],
+  "path_equations": [
+    "q=[2100 sin(2pi t),1000 sin(2pi t+0.55),700 sin(4pi t+0.20)]",
+    "q=[1700 sin(2pi t)+400 sin(4pi t),1250 cos(2pi t),1100 sin(6pi t+0.45)]",
+    "q=[400+1700 sin(2pi t),1150 sin(2pi t+1.1),950 sin(4pi t-0.65)]"
+  ],
+  "predictor": "The learned27point hinge map predicts a contact mask independently at each input. Exactly one linear equilibrium solve is taken with that frozen mask. Identical masks are grouped for one factorization and multiple right-hand sides. This result is an approximate predictor and its full nonlinear residual is certified. Adaptive queries replace only the queried state and its duplicate endpoint with a converged nonlinear solution. No time interpolation alters already equilibrated states.",
+  "predictor_ablations": [
+    "learned_hinge_without_physics_correction",
+    "preload_contact_mask_linear_equilibrium",
+    "learned_contact_mask_linear_equilibrium"
+  ],
+  "ablation_evaluation": "Same six new history-resolution combinations, primary threshold and goal-aware policy, identical nonlinear solver and all-material certificate. Also report initial stress error, equilibrium residual and contact mask error against direct reference. No tuning on these histories.",
+  "width_loss_thresholds": [
+    [
+      0.2,
+      0.1
+    ],
+    [
+      0.1,
+      0.05
+    ],
+    [
+      0.05,
+      0.025
+    ]
+  ],
+  "primary_threshold": [
+    0.1,
+    0.05
+  ],
+  "primary_exponent": 5,
+  "demand_exponents": [
+    3,
+    5
+  ],
+  "demand_reference_MPa": 100,
+  "selected_alpha": 8,
+  "top_material_candidates": 4,
+  "numeric_guard_MPa": 1e-08,
+  "numeric_comparison_tolerance": 1e-10,
+  "solver_residual_tolerance_N": 1e-07,
+  "max_threads": 2,
+  "policies": [
+    "uniform",
+    "residual",
+    "goal"
+  ],
+  "timing_repeats": 3,
+  "timing_policy_order": [
+    [
+      "uniform",
+      "residual",
+      "goal"
+    ],
+    [
+      "residual",
+      "goal",
+      "uniform"
+    ],
+    [
+      "goal",
+      "uniform",
+      "residual"
+    ]
+  ],
+  "verification": "Affine displacement Q4 patch, assembled reciprocity and positive definiteness, direct nonlinear equilibrium force residuals, independent exhaustive active-set solution for a small contact system, all-material stress and demand inclusion against direct histories, fixed-site mesh comparison for all three histories with65endpoints.",
+  "independence": "One structural operator and three prescribed deterministic loading families at two temporal resolutions. Material sites, time samples, resolutions and tolerances are correlated evaluations, not independent experimental samples.",
+  "preload": "Unshifted v. K includes Q4 elasticity plus two positive axial bolt springs. G selects bottom-node y displacements. F(v)=Kv+G^T[k min(Gv,0)]=Bq+f_pre. f_pre is -1000N at each top bolt node. Preloaded v0 is explicitly solved at q=0. One bottom-left x coordinate is fixed to remove horizontal rigid translation.",
+  "load_basis": "Top boundary lumped trapezoidal nodal weights. Uniform column normalized to sum1, linear x/32 column normalized to sum(abs)1, zero-mean cosine(2pi x/64) column normalized to sum(abs)1. All three act vertically. Thus q1 is resultantN and q2/q3 are signed distributed-load amplitudesN. Actual nodal forces and resultants are exported.",
+  "observation": "93 fixed physical locations, globalSxx from Q4 shape-function derivatives, plus two bolt stresses kb*v_bolt/area. Constant initial bolt stress is irrelevant to ranges and reported separately. Every material observation receives a certificate at every evaluated stopping state."
+}

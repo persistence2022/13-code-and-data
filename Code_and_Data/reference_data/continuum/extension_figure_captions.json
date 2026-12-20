@@ -1,0 +1,26 @@
+[
+  {
+    "stem": "continuum_structure_and_observation",
+    "question": "Which structural constraints and physical observation identities are compared?",
+    "caption": "Structure, pretension sequence and coordinate-preserving observations. (a) Selected exterior edges read directly from the actual h=4/3 mm C3D8I mesh; orange lines and nodes denote the two B31 bolts, and blue arrows indicate the external normal loading direction. (b) Each real pretension section is seated at 10 N, loaded to 4000 N, and then locked at its attained section displacement during the external path. The drawing is schematic. (c) The same 45 x-y observation sites, square clearance holes and dashed washer-coupling boundaries. The star is the final exterior demand maximum when separation is permitted, (8,8,8) mm; the square is the maximum under the no-separation constraint, (-24,-8,8) mm. (d) Seven native thickness layers of the fine mesh and five common z coordinates; z=2 and 6 mm require explicitly defined linear interpolation. Tangential contact remains frictionless in both models.",
+    "source": "models/continuum/plot_continuum_extensions.m"
+  },
+  {
+    "stem": "normal_constraint_load_transfer",
+    "question": "How does the normal-interface constraint change the signed force-transfer route?",
+    "caption": "Signed load transfer under the same non-proportional external path. (a,b) The applied vertical force, upper-interface normal resultant and sum of bolt axial section forces at h=4/3 mm. Positive interface force denotes compression acting upward on the upper plate; in the no-separation control it becomes tensile over part of the path. (c) Nodal pressure extrema, retaining negative tensile pressure in the control. (d) Maximum positive COPEN. The no-separation calculation has small positive numerical clearance associated with finite constraint enforcement; the plotting floor is 10^-8 mm and does not alter the saved values. The no-separation law operates from first contact during seating and pretension, so its locked stress field differs from the unilateral case.",
+    "source": "models/continuum/plot_continuum_extensions.m"
+  },
+  {
+    "stem": "fixed_material_counterfactual",
+    "question": "Are demand amplification and critical-location migration the same mechanism?",
+    "caption": "Fixed-material demand and location competition under the normal-interface counterfactual. (a) All 45 coordinate-paired sites in each of the exterior and middle observation layers at h=4/3 mm, with the equality line. The metric is D5=sum w(R/100 MPa)^5, including residual half cycles. (b) Largest fixed-history S11 ranges, retaining the absolute stress scale before the fifth power. (c) The exterior prefix-demand maximizer for each normal constraint; the initial zero-length prefix is excluded. Indices follow lexicographic x-y coordinates recorded in the accompanying tables. Location changes persist in the no-separation calculation even though its demand level is much lower. (d) Sitewise relative L2 residual of a descriptive fit of baseline-subtracted S11 to an intercept and the three prescribed load components. This measures departure from load superposition along this path, rather than prediction on unseen loading. The control changes the seating and locked state and is not a bonded-interface representation.",
+    "source": "models/continuum/plot_continuum_extensions.m"
+  },
+  {
+    "stem": "thickness_resolved_mechanics",
+    "question": "Why is the middle-plane S11 demand small and sensitive to discretization?",
+    "caption": "Thickness-resolved stress evidence at fixed physical coordinates. (a) The native incremental S11 profile at (x,y)=(8,8) mm when its finest-mesh exterior stress reaches its minimum, together with the thickness-mean plus linear-bending projection. The projection uses exact integrals of piecewise-linear interpolation between native nodal layers. (b,c) Fixed-history stress ranges and D5 across the native thickness layers of all three unilateral meshes. Points are native observations; connecting segments guide the eye. (d) Relative L2 residual of the incremental thickness profile after removing the mean and linear-bending components, across all 45 original x-y sites. The measured remainder is retained. Mid-plane S11 is not assumed to equal membrane stress. Small middle-plane ranges and fifth-power amplification explain the sensitivity of this observation without establishing mesh convergence.",
+    "source": "models/continuum/plot_continuum_extensions.m"
+  }
+]

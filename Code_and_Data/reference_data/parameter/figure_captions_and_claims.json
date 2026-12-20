@@ -1,0 +1,225 @@
+{
+  "figures": [
+    {
+      "figure_id": "phase_amplitude_O3",
+      "source": "plot_phase_maps.m",
+      "data": "figures/phase_maps_data.json",
+      "caption": "Exploratory sampled phase–amplitude response of the specified annular operator. The generalized load is a[80000+24000cos(2πt), 135000sin(2πt), 110000sin(4πt+φ)] N, with t=k/32, k=0,…,32. Each fixed-material history retains all residual half cycles; the demand is Σw(Δσ/σref)^m with σref=108.22536130248884 MPa. Each operator has 384 fixed materials. The 36 unique phases are 0° to 350° in 10° steps; 61 amplitudes are 0.01,0.03,…,1.19,1.20. The 360° column repeats 0° solely to close the display. Colored cells show computed grid values without spatial smoothing. The black curve joins the first-release amplitudes calculated on the fully closed branch at sampled phases. It is a guide between those phases, not an exact two-parameter event boundary. Panels show (a) the fraction of released contact channels among 8 channels and 32 unique time states; (b) the bolt of the m=5 controlling material; (c) log10 of maximum dimensionless m=5 demand; (d) log10 of the unilateral-to-fully-closed maximum-demand ratio; (e) loss incurred when selecting the material maximizing the fully closed m=5 demand, evaluated using unilateral demand; and (f) m=5 loss incurred when selecting the unilateral m=3 controller. Selection loss is 1−Dselected/Dmax. Tiny roundoff excursions around ratio one are retained in data; the O3 ratio color scale begins at zero log ratio.",
+      "scientific_claims": {
+        "operator_id": "O3",
+        "unique_grid_cells": 2196,
+        "ratio_below_one_count_tolerance_1e_10": 0,
+        "ratio_below_one_count_raw": 521,
+        "minimum_ratio": 0.9999999999999041,
+        "minimum_at": {
+          "phase_degrees": 0,
+          "amplitude": 0.01,
+          "unilateral_D5max": 7.790301280091785e-13,
+          "closed_D5max": 7.790301280092532e-13
+        },
+        "maximum_ratio": 277.1918614687303,
+        "maximum_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_D5max": 5.125120171615873,
+          "closed_D5max": 0.018489432353676925
+        },
+        "maximum_closed_selected_regret": 0.9926954500336893,
+        "maximum_cross_exponent_regret": 0.06281672520868709,
+        "different_exponent_controller_count": 139,
+        "first_release_min": 0.46765061108643985,
+        "first_release_max": 0.5707277170161033
+      },
+      "scope": "Specified discrete operator and fixed-start finite-history functional; exploratory parameter map, not an independent new 72-path policy evaluation."
+    },
+    {
+      "figure_id": "phase_amplitude_O4",
+      "source": "plot_phase_maps.m",
+      "data": "figures/phase_maps_data.json",
+      "caption": "Exploratory sampled phase–amplitude response of the specified annular operator. The generalized load is a[80000+24000cos(2πt), 135000sin(2πt), 110000sin(4πt+φ)] N, with t=k/32, k=0,…,32. Each fixed-material history retains all residual half cycles; the demand is Σw(Δσ/σref)^m with σref=108.22536130248884 MPa. Each operator has 384 fixed materials. The 36 unique phases are 0° to 350° in 10° steps; 61 amplitudes are 0.01,0.03,…,1.19,1.20. The 360° column repeats 0° solely to close the display. Colored cells show computed grid values without spatial smoothing. The black curve joins the first-release amplitudes calculated on the fully closed branch at sampled phases. It is a guide between those phases, not an exact two-parameter event boundary. Panels show (a) the fraction of released contact channels among 8 channels and 32 unique time states; (b) the bolt of the m=5 controlling material; (c) log10 of maximum dimensionless m=5 demand; (d) log10 of the unilateral-to-fully-closed maximum-demand ratio; (e) loss incurred when selecting the material maximizing the fully closed m=5 demand, evaluated using unilateral demand; and (f) m=5 loss incurred when selecting the unilateral m=3 controller. Selection loss is 1−Dselected/Dmax. Tiny roundoff excursions around ratio one are retained in data; the O3 ratio color scale begins at zero log ratio.",
+      "scientific_claims": {
+        "operator_id": "O4",
+        "unique_grid_cells": 2196,
+        "ratio_below_one_count_tolerance_1e_10": 6,
+        "ratio_below_one_count_raw": 949,
+        "minimum_ratio": 0.9944100931683891,
+        "minimum_at": {
+          "phase_degrees": 100,
+          "amplitude": 1.05,
+          "unilateral_D5max": 0.8794020218645442,
+          "closed_D5max": 0.8843454304275953
+        },
+        "maximum_ratio": 2.7474742516578843,
+        "maximum_at": {
+          "phase_degrees": 260,
+          "amplitude": 1.2,
+          "unilateral_D5max": 4.276185462014394,
+          "closed_D5max": 1.5564060188859103
+        },
+        "maximum_closed_selected_regret": 0.6359906980939836,
+        "maximum_cross_exponent_regret": 0.3502110287454273,
+        "different_exponent_controller_count": 334,
+        "first_release_min": 0.8921445463213982,
+        "first_release_max": 1.037081590142974
+      },
+      "scope": "Specified discrete operator and fixed-start finite-history functional; exploratory parameter map, not an independent new 72-path policy evaluation."
+    },
+    {
+      "figure_id": "global_bound_dominance",
+      "source": "plot_bound_dominance.m",
+      "data": "figures/dominance_data.json",
+      "caption": "Global bound dominance and complementary local cycle information. Panels (a,b) are analytic interval-width ratios for N=33 and m=3 or 5, using z=Dhat^(1/m)/[W^(1/m)R/σref], v=2ε/R and W=(N−1)/2. The plotted z range begins at (N−1)^(−1/m), a necessary finite-history bound for nonconstant histories; the diagram is an algebraic comparison and does not assert that every pair is generated by the contact model. The root interval is contained in the integral interval, including the lower truncation. Panel (c) shows actual saved intervals at material 177 of path N1_P01 after ten goal-aware queries; demand is normalized by its reference value. Panel (d) shows the corresponding per-time stress-error radii including the 10^−8 MPa numerical guard, with the certified rainflow endpoints highlighted. The local trace yields an interval visibly narrower than the global root interval because the paired endpoints have much smaller uncertainty than the worst intermediate time. The illustrative path is the first in lexical order satisfying the predeclared display rule: accepted selected-material trace and hybrid width at most half the root width; its reference demand is not used in that selection.",
+      "scientific_claims": [
+        "For the same N, m≥1, stress scale and uniform radius, Iroot is a subset of Iintegral.",
+        "Equality holds for m=1, ε=0 or a constant predicted history.",
+        "The global root and a valid local execution trace carry complementary information; the two global bounds do not alternate as the tighter exact-arithmetic bound."
+      ],
+      "scope": "Analytic power-cost relation plus one explicitly selected existing numerical decision state."
+    },
+    {
+      "figure_id": "finite_periodic_comparison",
+      "source": "plot_periodic_comparison.m",
+      "data": "figures/periodic_comparison_data.json",
+      "caption": "Effect of finite-block boundary counting on cyclic demand and controlling material. The same computed mechanical histories are processed using two counting conventions. The finite convention uses the stored t=0 start, retains all residual half cycles and closes at t=1. The periodic convention rotates each material’s 32 unique states to its first global maximum, appends that extremum, and applies the same full/half-cycle counter. A global-minimum rotation and the incremental demands of two, three and four repetitions agree with this periodic value at the checked histories. All panels use m=5. Panels (a,b) show periodic/finite maximum demand for O3 and O4; (c,d) classify controlling-material changes as 0 for a common controller, 1 for a different material on the same bolt, or 2 for a different bolt; (e,f) show periodic minus finite loss of the closed-reference selection, using the closed and unilateral histories consistently within each convention. Each cell is computed; 360° repeats 0°. The black first-release guide is identical for both conventions because the mechanical solution is unchanged. This comparison is a result-informed secondary analysis of the complete grid; the original finite-history definition and the independent 72-path decision evaluation remain unchanged.",
+      "scientific_claims": [
+        {
+          "operator_id": "O3",
+          "unique_cells": 2196,
+          "by_exponent": [
+            {
+              "m": 3,
+              "periodic_to_finite_min": 1.0452744434487553,
+              "periodic_to_finite_max": 1.5992824357142854,
+              "periodic_to_finite_maximum_at": {
+                "phase_degrees": 20,
+                "amplitude": 0.57,
+                "periodic_Dmax": 0.018780171954038867,
+                "finite_Dmax": 0.011742873888095385
+              },
+              "different_controlling_sets_count": 422,
+              "different_controlling_bolt_count": 422,
+              "periodic_closed_selected_regret_max": 0.9223337596205594,
+              "periodic_minus_finite_regret_min": -0.9357171859815377,
+              "periodic_minus_finite_regret_max": 0.09313249667011703,
+              "periodic_unilateral_to_closed_min": 0.9953774299757574,
+              "periodic_unilateral_to_closed_max": 27.657355670235944,
+              "periodic_suppression_cells_tolerance_1e_10": 1,
+              "periodic_minimum_ratio_at": {
+                "phase_degrees": 80,
+                "amplitude": 0.55,
+                "unilateral_Dmax": 0.009866594085065118,
+                "closed_Dmax": 0.009912414917128893
+              },
+              "periodic_maximum_ratio_at": {
+                "phase_degrees": 260,
+                "amplitude": 1.2,
+                "unilateral_Dmax": 2.8473824043959004,
+                "closed_Dmax": 0.10295208400780599
+              }
+            },
+            {
+              "m": 5,
+              "periodic_to_finite_min": 1.0753995598795072,
+              "periodic_to_finite_max": 1.8823045802790368,
+              "periodic_to_finite_maximum_at": {
+                "phase_degrees": 20,
+                "amplitude": 0.57,
+                "periodic_Dmax": 0.0013253147653800486,
+                "finite_Dmax": 0.0007040915584360854
+              },
+              "different_controlling_sets_count": 341,
+              "different_controlling_bolt_count": 341,
+              "periodic_closed_selected_regret_max": 0.9866875989833718,
+              "periodic_minus_finite_regret_min": -0.9902628761667389,
+              "periodic_minus_finite_regret_max": 0.10797830782339224,
+              "periodic_unilateral_to_closed_min": 0.9923075939294091,
+              "periodic_unilateral_to_closed_max": 252.92760521444933,
+              "periodic_suppression_cells_tolerance_1e_10": 1,
+              "periodic_minimum_ratio_at": {
+                "phase_degrees": 80,
+                "amplitude": 0.55,
+                "unilateral_Dmax": 0.0004538845877168048,
+                "closed_Dmax": 0.0004574031182402634
+              },
+              "periodic_maximum_ratio_at": {
+                "phase_degrees": 260,
+                "amplitude": 1.2,
+                "unilateral_Dmax": 5.719896043696158,
+                "closed_Dmax": 0.02261475586599746
+              }
+            }
+          ]
+        },
+        {
+          "operator_id": "O4",
+          "unique_cells": 2196,
+          "by_exponent": [
+            {
+              "m": 3,
+              "periodic_to_finite_min": 1.0676077381434714,
+              "periodic_to_finite_max": 1.5902520693088475,
+              "periodic_to_finite_maximum_at": {
+                "phase_degrees": 0,
+                "amplitude": 1.09,
+                "periodic_Dmax": 1.6203137164483778,
+                "finite_Dmax": 1.0189036994321257
+              },
+              "different_controlling_sets_count": 980,
+              "different_controlling_bolt_count": 980,
+              "periodic_closed_selected_regret_max": 0.48463511581607166,
+              "periodic_minus_finite_regret_min": -0.39600820143181437,
+              "periodic_minus_finite_regret_max": 0.126504315536472,
+              "periodic_unilateral_to_closed_min": 0.9999628290693311,
+              "periodic_unilateral_to_closed_max": 1.9311844210927818,
+              "periodic_suppression_cells_tolerance_1e_10": 17,
+              "periodic_minimum_ratio_at": {
+                "phase_degrees": 90,
+                "amplitude": 1.01,
+                "unilateral_Dmax": 0.8905447935401588,
+                "closed_Dmax": 0.890577897149429
+              },
+              "periodic_maximum_ratio_at": {
+                "phase_degrees": 260,
+                "amplitude": 1.2,
+                "unilateral_Dmax": 2.813217667712702,
+                "closed_Dmax": 1.4567317533147932
+              }
+            },
+            {
+              "m": 5,
+              "periodic_to_finite_min": 1.114003889195473,
+              "periodic_to_finite_max": 1.8770166160316182,
+              "periodic_to_finite_maximum_at": {
+                "phase_degrees": 180,
+                "amplitude": 1.15,
+                "periodic_Dmax": 2.750953614353546,
+                "finite_Dmax": 1.4655989674559207
+              },
+              "different_controlling_sets_count": 910,
+              "different_controlling_bolt_count": 910,
+              "periodic_closed_selected_regret_max": 0.6672476199043975,
+              "periodic_minus_finite_regret_min": -0.5165667882708429,
+              "periodic_minus_finite_regret_max": 0.1801669110439602,
+              "periodic_unilateral_to_closed_min": 0.9999963978553881,
+              "periodic_unilateral_to_closed_max": 2.981557005648724,
+              "periodic_suppression_cells_tolerance_1e_10": 17,
+              "periodic_minimum_ratio_at": {
+                "phase_degrees": 90,
+                "amplitude": 1.01,
+                "unilateral_Dmax": 0.8064213698581241,
+                "closed_Dmax": 0.8064242747149801
+              },
+              "periodic_maximum_ratio_at": {
+                "phase_degrees": 260,
+                "amplitude": 1.2,
+                "unilateral_Dmax": 5.581390756034457,
+                "closed_Dmax": 1.8719718407061159
+              }
+            }
+          ]
+        }
+      ],
+      "scope": "Comparative counting of the same sampled mechanical cycles; no extension of the finite-history certificate to a data-dependent rotation is asserted."
+    }
+  ]
+}

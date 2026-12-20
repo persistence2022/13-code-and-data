@@ -1,0 +1,52 @@
+[
+  {
+    "operator_id": "O3",
+    "unique_grid_cells": 2196,
+    "ratio_below_one_count_tolerance_1e_10": 0,
+    "ratio_below_one_count_raw": 521,
+    "minimum_ratio": 0.99999999999990408,
+    "minimum_at": {
+      "phase_degrees": 0,
+      "amplitude": 0.01,
+      "unilateral_D5max": 7.7903012800917849E-13,
+      "closed_D5max": 7.7903012800925322E-13
+    },
+    "maximum_ratio": 277.19186146873028,
+    "maximum_at": {
+      "phase_degrees": 260,
+      "amplitude": 1.2,
+      "unilateral_D5max": 5.1251201716158734,
+      "closed_D5max": 0.018489432353676925
+    },
+    "maximum_closed_selected_regret": 0.99269545003368931,
+    "maximum_cross_exponent_regret": 0.062816725208687085,
+    "different_exponent_controller_count": 139,
+    "first_release_min": 0.46765061108643985,
+    "first_release_max": 0.57072771701610325
+  },
+  {
+    "operator_id": "O4",
+    "unique_grid_cells": 2196,
+    "ratio_below_one_count_tolerance_1e_10": 6,
+    "ratio_below_one_count_raw": 949,
+    "minimum_ratio": 0.99441009316838913,
+    "minimum_at": {
+      "phase_degrees": 100,
+      "amplitude": 1.05,
+      "unilateral_D5max": 0.87940202186454419,
+      "closed_D5max": 0.88434543042759528
+    },
+    "maximum_ratio": 2.7474742516578843,
+    "maximum_at": {
+      "phase_degrees": 260,
+      "amplitude": 1.2,
+      "unilateral_D5max": 4.2761854620143938,
+      "closed_D5max": 1.5564060188859103
+    },
+    "maximum_closed_selected_regret": 0.63599069809398356,
+    "maximum_cross_exponent_regret": 0.35021102874542731,
+    "different_exponent_controller_count": 334,
+    "first_release_min": 0.89214454632139817,
+    "first_release_max": 1.037081590142974
+  }
+]

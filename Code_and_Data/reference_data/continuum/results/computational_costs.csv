@@ -1,0 +1,5 @@
+h_mm,endpoints,solid_C3D8I_elements,beam_B31_elements,user_nodes,CPUs,memory_limit_MB,job_wall_seconds,solver_reported_CPU_seconds,solver_reported_wall_seconds,cost_scope
+4.0,65,480,8,918,2,2048,89.3479733,90.0,70.0,"job wall includes startup,input processing,solve,wrap-up; excludes ODB extraction and plotting"
+2.0,65,3840,8,5442,2,2048,247.6978758,387.0,228.0,"job wall includes startup,input processing,solve,wrap-up; excludes ODB extraction and plotting"
+2.0,129,3840,8,5442,2,2048,422.1161265,680.0,400.0,"job wall includes startup,input processing,solve,wrap-up; excludes ODB extraction and plotting"
+1.33333333333333,65,12960,8,16462,2,2048,816.7725882,1430.0,793.0,"job wall includes startup,input processing,solve,wrap-up; excludes ODB extraction and plotting"

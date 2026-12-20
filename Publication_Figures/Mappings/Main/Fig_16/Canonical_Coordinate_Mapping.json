@@ -1,0 +1,321 @@
+{
+  "ordering": "ascending x, then ascending y",
+  "index_base": 1,
+  "mapping": [
+    {
+      "display_index": 1,
+      "x_mm": -28,
+      "y_mm": -12,
+      "midplane_material_id": 1,
+      "surface_material_id": 46
+    },
+    {
+      "display_index": 2,
+      "x_mm": -28,
+      "y_mm": -8,
+      "midplane_material_id": 10,
+      "surface_material_id": 55
+    },
+    {
+      "display_index": 3,
+      "x_mm": -28,
+      "y_mm": -0,
+      "midplane_material_id": 19,
+      "surface_material_id": 64
+    },
+    {
+      "display_index": 4,
+      "x_mm": -28,
+      "y_mm": 8,
+      "midplane_material_id": 28,
+      "surface_material_id": 73
+    },
+    {
+      "display_index": 5,
+      "x_mm": -28,
+      "y_mm": 12,
+      "midplane_material_id": 37,
+      "surface_material_id": 82
+    },
+    {
+      "display_index": 6,
+      "x_mm": -24,
+      "y_mm": -12,
+      "midplane_material_id": 2,
+      "surface_material_id": 47
+    },
+    {
+      "display_index": 7,
+      "x_mm": -24,
+      "y_mm": -8,
+      "midplane_material_id": 11,
+      "surface_material_id": 56
+    },
+    {
+      "display_index": 8,
+      "x_mm": -24,
+      "y_mm": -0,
+      "midplane_material_id": 20,
+      "surface_material_id": 65
+    },
+    {
+      "display_index": 9,
+      "x_mm": -24,
+      "y_mm": 8,
+      "midplane_material_id": 29,
+      "surface_material_id": 74
+    },
+    {
+      "display_index": 10,
+      "x_mm": -24,
+      "y_mm": 12,
+      "midplane_material_id": 38,
+      "surface_material_id": 83
+    },
+    {
+      "display_index": 11,
+      "x_mm": -8,
+      "y_mm": -12,
+      "midplane_material_id": 3,
+      "surface_material_id": 48
+    },
+    {
+      "display_index": 12,
+      "x_mm": -8,
+      "y_mm": -8,
+      "midplane_material_id": 12,
+      "surface_material_id": 57
+    },
+    {
+      "display_index": 13,
+      "x_mm": -8,
+      "y_mm": -0,
+      "midplane_material_id": 21,
+      "surface_material_id": 66
+    },
+    {
+      "display_index": 14,
+      "x_mm": -8,
+      "y_mm": 8,
+      "midplane_material_id": 30,
+      "surface_material_id": 75
+    },
+    {
+      "display_index": 15,
+      "x_mm": -8,
+      "y_mm": 12,
+      "midplane_material_id": 39,
+      "surface_material_id": 84
+    },
+    {
+      "display_index": 16,
+      "x_mm": -4,
+      "y_mm": -12,
+      "midplane_material_id": 4,
+      "surface_material_id": 49
+    },
+    {
+      "display_index": 17,
+      "x_mm": -4,
+      "y_mm": -8,
+      "midplane_material_id": 13,
+      "surface_material_id": 58
+    },
+    {
+      "display_index": 18,
+      "x_mm": -4,
+      "y_mm": -0,
+      "midplane_material_id": 22,
+      "surface_material_id": 67
+    },
+    {
+      "display_index": 19,
+      "x_mm": -4,
+      "y_mm": 8,
+      "midplane_material_id": 31,
+      "surface_material_id": 76
+    },
+    {
+      "display_index": 20,
+      "x_mm": -4,
+      "y_mm": 12,
+      "midplane_material_id": 40,
+      "surface_material_id": 85
+    },
+    {
+      "display_index": 21,
+      "x_mm": -0,
+      "y_mm": -12,
+      "midplane_material_id": 5,
+      "surface_material_id": 50
+    },
+    {
+      "display_index": 22,
+      "x_mm": -0,
+      "y_mm": -8,
+      "midplane_material_id": 14,
+      "surface_material_id": 59
+    },
+    {
+      "display_index": 23,
+      "x_mm": -0,
+      "y_mm": -0,
+      "midplane_material_id": 23,
+      "surface_material_id": 68
+    },
+    {
+      "display_index": 24,
+      "x_mm": -0,
+      "y_mm": 8,
+      "midplane_material_id": 32,
+      "surface_material_id": 77
+    },
+    {
+      "display_index": 25,
+      "x_mm": -0,
+      "y_mm": 12,
+      "midplane_material_id": 41,
+      "surface_material_id": 86
+    },
+    {
+      "display_index": 26,
+      "x_mm": 4,
+      "y_mm": -12,
+      "midplane_material_id": 6,
+      "surface_material_id": 51
+    },
+    {
+      "display_index": 27,
+      "x_mm": 4,
+      "y_mm": -8,
+      "midplane_material_id": 15,
+      "surface_material_id": 60
+    },
+    {
+      "display_index": 28,
+      "x_mm": 4,
+      "y_mm": -0,
+      "midplane_material_id": 24,
+      "surface_material_id": 69
+    },
+    {
+      "display_index": 29,
+      "x_mm": 4,
+      "y_mm": 8,
+      "midplane_material_id": 33,
+      "surface_material_id": 78
+    },
+    {
+      "display_index": 30,
+      "x_mm": 4,
+      "y_mm": 12,
+      "midplane_material_id": 42,
+      "surface_material_id": 87
+    },
+    {
+      "display_index": 31,
+      "x_mm": 8,
+      "y_mm": -12,
+      "midplane_material_id": 7,
+      "surface_material_id": 52
+    },
+    {
+      "display_index": 32,
+      "x_mm": 8,
+      "y_mm": -8,
+      "midplane_material_id": 16,
+      "surface_material_id": 61
+    },
+    {
+      "display_index": 33,
+      "x_mm": 8,
+      "y_mm": -0,
+      "midplane_material_id": 25,
+      "surface_material_id": 70
+    },
+    {
+      "display_index": 34,
+      "x_mm": 8,
+      "y_mm": 8,
+      "midplane_material_id": 34,
+      "surface_material_id": 79
+    },
+    {
+      "display_index": 35,
+      "x_mm": 8,
+      "y_mm": 12,
+      "midplane_material_id": 43,
+      "surface_material_id": 88
+    },
+    {
+      "display_index": 36,
+      "x_mm": 24,
+      "y_mm": -12,
+      "midplane_material_id": 8,
+      "surface_material_id": 53
+    },
+    {
+      "display_index": 37,
+      "x_mm": 24,
+      "y_mm": -8,
+      "midplane_material_id": 17,
+      "surface_material_id": 62
+    },
+    {
+      "display_index": 38,
+      "x_mm": 24,
+      "y_mm": -0,
+      "midplane_material_id": 26,
+      "surface_material_id": 71
+    },
+    {
+      "display_index": 39,
+      "x_mm": 24,
+      "y_mm": 8,
+      "midplane_material_id": 35,
+      "surface_material_id": 80
+    },
+    {
+      "display_index": 40,
+      "x_mm": 24,
+      "y_mm": 12,
+      "midplane_material_id": 44,
+      "surface_material_id": 89
+    },
+    {
+      "display_index": 41,
+      "x_mm": 28,
+      "y_mm": -12,
+      "midplane_material_id": 9,
+      "surface_material_id": 54
+    },
+    {
+      "display_index": 42,
+      "x_mm": 28,
+      "y_mm": -8,
+      "midplane_material_id": 18,
+      "surface_material_id": 63
+    },
+    {
+      "display_index": 43,
+      "x_mm": 28,
+      "y_mm": -0,
+      "midplane_material_id": 27,
+      "surface_material_id": 72
+    },
+    {
+      "display_index": 44,
+      "x_mm": 28,
+      "y_mm": 8,
+      "midplane_material_id": 36,
+      "surface_material_id": 81
+    },
+    {
+      "display_index": 45,
+      "x_mm": 28,
+      "y_mm": 12,
+      "midplane_material_id": 45,
+      "surface_material_id": 90
+    }
+  ]
+}

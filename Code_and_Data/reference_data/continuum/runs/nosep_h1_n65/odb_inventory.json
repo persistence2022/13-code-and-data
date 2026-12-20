@@ -1,0 +1,96 @@
+{
+  "instance": "PART-1-1",
+  "field_keys": [
+    "CNORMF   CONTACT_UP/CONTACT_LOW",
+    "COPEN    CONTACT_UP/CONTACT_LOW",
+    "CPRESS   CONTACT_UP/CONTACT_LOW",
+    "CSHEAR1  CONTACT_UP/CONTACT_LOW",
+    "CSHEAR2  CONTACT_UP/CONTACT_LOW",
+    "CSHEARF  CONTACT_UP/CONTACT_LOW",
+    "CSLIP1   CONTACT_UP/CONTACT_LOW",
+    "CSLIP2   CONTACT_UP/CONTACT_LOW",
+    "CSTATUS  CONTACT_UP/CONTACT_LOW",
+    "E",
+    "LE",
+    "RF",
+    "RM",
+    "S",
+    "SF",
+    "SM",
+    "U",
+    "UR"
+  ],
+  "field_components": {
+    "CNORMF   CONTACT_UP/CONTACT_LOW": [
+      "CNORMF1",
+      "CNORMF2",
+      "CNORMF3"
+    ],
+    "COPEN    CONTACT_UP/CONTACT_LOW": [],
+    "CPRESS   CONTACT_UP/CONTACT_LOW": [],
+    "CSHEAR1  CONTACT_UP/CONTACT_LOW": [],
+    "CSHEAR2  CONTACT_UP/CONTACT_LOW": [],
+    "CSHEARF  CONTACT_UP/CONTACT_LOW": [
+      "CSHEARF1",
+      "CSHEARF2",
+      "CSHEARF3"
+    ],
+    "CSLIP1   CONTACT_UP/CONTACT_LOW": [],
+    "CSLIP2   CONTACT_UP/CONTACT_LOW": [],
+    "CSTATUS  CONTACT_UP/CONTACT_LOW": [],
+    "E": [
+      "E11",
+      "E22",
+      "E12"
+    ],
+    "LE": [
+      "LE11",
+      "LE22",
+      "LE33",
+      "LE12",
+      "LE13",
+      "LE23"
+    ],
+    "RF": [
+      "RF1",
+      "RF2",
+      "RF3"
+    ],
+    "RM": [
+      "RM1",
+      "RM2",
+      "RM3"
+    ],
+    "S": [
+      "S11",
+      "S22",
+      "S33",
+      "S12",
+      "S13",
+      "S23"
+    ],
+    "SF": [
+      "SF1",
+      "SF2",
+      "SF3"
+    ],
+    "SM": [
+      "SM1",
+      "SM2",
+      "SM3"
+    ],
+    "U": [
+      "U1",
+      "U2",
+      "U3"
+    ],
+    "UR": [
+      "UR1",
+      "UR2",
+      "UR3"
+    ]
+  },
+  "history_regions": [
+    "Assembly Assembly-1"
+  ]
+}

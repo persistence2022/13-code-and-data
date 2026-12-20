@@ -1,0 +1,16 @@
+{
+  "equivalent_initial_force_per_bolt_N": 1000,
+  "equivalent_initial_extension_mm": 0.01,
+  "initial_bolt_tension_N": [
+    957.53131733534417,
+    957.53131733534428
+  ],
+  "initial_bolt_stress_MPa": [
+    16.509160643712832,
+    16.509160643712832
+  ],
+  "initial_foundation_resultant_N": 1915.0626346707147,
+  "initial_vertical_balance_error_N": 2.6147972675971687E-11,
+  "initial_maximum_force_residual_N": 3.0695446184836328E-12,
+  "initial_active_contacts": 46
+}

@@ -1,0 +1,4 @@
+operator_id,path_id,design_cell,uniform_queries,residual_queries,goal_queries,queries_saved_vs_residual,relative_saving_vs_residual,reference_contact_masks
+N3,N3_P08,highload_proportional,29,29,30,-1,-0.034482758620689724,4
+N5,N5_P02,lowload_proportional,27,10,11,-1,-0.10000000000000009,1
+N5,N5_P05,lowload_nonproportional,29,15,17,-2,-0.1333333333333333,1

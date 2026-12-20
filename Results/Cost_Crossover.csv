@@ -1,0 +1,4 @@
+repeat,direct_solves,goal_with_calibration,direct_seconds,goal_with_fitting_seconds,extra_ms_per_solve_at_parity
+1,2304,1636,0.6533748,5.761318,7.64662155688623
+2,2304,1636,0.6116472,5.6449797,7.53492889221557
+3,2304,1636,0.618429,5.7274566,7.64824491017964

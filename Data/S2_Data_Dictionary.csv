@@ -1,0 +1,27 @@
+﻿file,field,definition,unit
+S2_Family_Comparison.csv,family,"Stable input-family identifier; O identifies one of four fixed operators, P a development history, PH a controlled-phase history, and PRE80/PRE120 proportional preload.",dimensionless
+S2_Family_Comparison.csv,contact_cells,Number of open amplitude intervals in the common contact partition of the 33 sampled endpoints.,dimensionless
+S2_Family_Comparison.csv,material_counting_cells,Sum of final material-specific counting intervals over all 384 material points.,dimensionless
+S2_Family_Comparison.csv,comparison_cuts,Additional adaptive cuts introduced by counting comparisons; this is not the total number of material-cell boundaries.,dimensionless
+S2_Family_Comparison.csv,first_release_amplitude,"Minimum positive all-contact admissibility threshold over nodes and stored endpoints; may lie outside [0.01,1.2].",dimensionless
+S2_Family_Comparison.csv,strict_exchanges_m3,"Number of adjacent envelope open intervals whose numerical controlling sets have empty intersection, for exponent 3.",dimensionless
+S2_Family_Comparison.csv,strict_exchanges_m5,Same definition for exponent 5.,dimensionless
+S2_Controlling_Sets.csv,left; right,Open amplitude interval boundaries.,dimensionless
+S2_Controlling_Sets.csv,numerical_controlling_set,"Semicolon-separated material IDs whose midpoint demands lie within 5e-11 times the maximum demand. This is a numerical candidate set, not an exact coefficient-identity assertion.",dimensionless
+S2_Controlling_Sets.csv,representative,Smallest selected representative returned by the stored envelope implementation.,dimensionless
+S2_Controlling_Sets.csv,source_envelope_interval,One-based envelope interval index within a family and exponent.,dimensionless
+S2_Strict_Exchanges.csv,amplitude,"Root amplitude in [0.01,1.2].",dimensionless
+S2_Strict_Exchanges.csv,left_representative; right_representative,Representatives of the adjacent disjoint numerical controlling sets. Use S2_Controlling_Sets.csv for the complete sets.,dimensionless
+S2_Strict_Exchanges.csv,maximum_demand,Maximum normalized range demand at the event.,dimensionless
+S2_Strict_Exchanges.csv,left_material_demand; right_material_demand,Demands of the two representative materials evaluated at the event.,dimensionless
+S2_O4P10_Events.csv,event_controlling_set,"Numerical set at the reported event, with both crossing materials retained.",dimensionless
+S2_O4P10_Events.csv,polynomial_demand_difference,Absolute difference of the competing demand polynomials after root substitution.,dimensionless
+S2_O4P10_Events.csv,contact_channel,"One-based contact channel, populated for first release.",dimensionless
+S2_O4P10_Events.csv,endpoint_index,"One-based stored history endpoint, populated for first release.",dimensionless
+S2_Envelope_Root_Diagnostics.json,numerical_coefficient_coincidences,"Comparisons treated as coincident at the coefficient tolerance, not a symbolic proof of identity.",dimensionless
+S2_Envelope_Root_Diagnostics.json,near_stationary_candidates,Candidate roots retained near stationary points by the polynomial value tolerance.,dimensionless
+S2_Envelope_Root_Diagnostics.json,polynomial_backsubstitution,Maximum normalized polynomial residual among candidate roots.,dimensionless
+S2_Envelope_Root_Diagnostics.json,envelope_tie_roots,"Rows [amplitude, material1, material2, absolute demand difference, coefficient scale, exponent].",dimensionless
+S2_Family_Events.json,constant_comparison_ties,Count of identically constant affine stack comparisons recorded during the event algorithm; distinct from numerical governing-set tolerance.,dimensionless
+S2_Family_Events.json,options,"Fixed amplitude tolerance 2e-11, local-coordinate root tolerance 2e-12, coefficient tolerance 2e-13, polynomial value tolerance 2e-11, displacement tolerance 1e-11 mm, controlling-set relative tolerance 5e-11, verification tolerance 1e-8, exponent set [3,5], demand scale 108.22536130248884 MPa.",dimensionless
+S2_Family_Events.json,case_info.path_class,"Inherited nominal development label only; not a measured contact-regime classification. Scientific grouping uses family ID, role, phase and preload factor.",dimensionless

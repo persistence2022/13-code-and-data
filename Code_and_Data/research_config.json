@@ -1,0 +1,17 @@
+{
+  "default_mode": "verify",
+  "executables": {
+    "python": "python",
+    "matlab": "",
+    "abaqus": "abaqus"
+  },
+  "output_directory": "results",
+  "modules": [
+    "decision",
+    "mechanism",
+    "parameter",
+    "engineering",
+    "continuum"
+  ],
+  "requirements": "MATLAB R2024b with Signal Processing Toolbox. Python 3 with numpy and pandas. Vector PDF export also requires pypdf. Abaqus/Standard 2025 is required only for fe_compute."
+}

@@ -1,0 +1,51 @@
+{
+  "comparison": "Fixed-budget prediction accuracy of residual-priority and uniform equilibrium allocation",
+  "data_file": "Development_Comparison.csv",
+  "sample": {
+    "operators": 4,
+    "paths_per_operator": 12,
+    "unique_paths": 48,
+    "policy_rows": 96,
+    "budget_per_path": 8,
+    "demand_exponent": 5
+  },
+  "metric_definition": "absolute_log_Dmax_ratio = abs(log(predicted_Dmax/reference_Dmax)); the natural logarithm is used.",
+  "comparison_definition": "The same hinge surrogate, training responses, interpolation correction, paths and eight additional equilibrium queries are used for both policies.",
+  "median_target_definition": "At least 20% reduction in the across-path median absolute log error relative to uniform allocation, with no increase in median selected-location regret.",
+  "median_reduction_formula": "100 * (1 - median(error_residual)/median(error_uniform))",
+  "tail_change_formula": "100 * (q95(error_residual)/q95(error_uniform) - 1)",
+  "quantile_definition": "The sample 95th percentile uses linear interpolation at rank 1+(48-1)*0.95 in ascending order.",
+  "source_provenance": {
+    "original_metric_table_sha256": "af1733b0a3b79ccf00070f1ff4e4bfbfa9cd3802554eba2ee8a9e738dc34ecb4",
+    "target_specification_sha256": "5b4ecbb19697b287a254052d2f2cd5f0bae971c9e495436ae7dd09bcb9ebf66e",
+    "path_design_sha256": "00523a9b59da244e49f71d48c6bf9a8059fcdd7f6147e119961f639bcf97d38f",
+    "selection": "Retain the original metric-table values for exponent 5, budget 8 and the two named allocation policies; preserve operator, path and design-cell identities."
+  },
+  "relation_to_stopping_query_study": "This is a fixed-budget accuracy comparison on the 48-path set subsequently used for strategy development. The principal 72-path study instead compares stopping-query counts under joint certified demand-width and material-selection-loss criteria.",
+  "scientific_outcome": "The median accuracy improvement is below the specified target, while the 95th percentile increases. These statistics describe the fixed-budget predictor comparison and are retained alongside the separate stopping-query results.",
+  "statistics": {
+    "hinge_uniform": {
+      "paths": 48,
+      "median_absolute_log_error": 0.020921620986356998,
+      "q95_absolute_log_error_linear": 0.14244436247438902,
+      "mean_absolute_log_error": 0.047670119268062014,
+      "maximum_absolute_log_error": 0.578652176591597,
+      "median_location_regret": 0.0
+    },
+    "hinge_residual": {
+      "paths": 48,
+      "median_absolute_log_error": 0.02086536710285775,
+      "q95_absolute_log_error_linear": 0.16236690934876874,
+      "mean_absolute_log_error": 0.04695363114706134,
+      "maximum_absolute_log_error": 0.232671270152682,
+      "median_location_regret": 0.0
+    }
+  },
+  "median_error_reduction_percent": 0.2688791826213288,
+  "q95_error_increase_percent": 13.986195401704094,
+  "required_median_reduction_percent": 20,
+  "median_error_target_met": false,
+  "median_location_regret_did_not_increase": true,
+  "joint_accuracy_target_met": false,
+  "comparison_csv_sha256": "964787888b086737734aacb3bc3e2c2fa501ce6d2fdd1abe848f962120368971"
+}

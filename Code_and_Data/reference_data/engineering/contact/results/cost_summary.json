@@ -1,0 +1,97 @@
+{
+  "uniform": {
+    "queries_per_six_conditions": 576,
+    "repeat_online_totals_s": [
+      4.959516,
+      4.9630247,
+      5.0039888
+    ],
+    "mean_components_s": {
+      "online_seconds": 4.975509833333333,
+      "query_seconds": 2.630926166666667,
+      "residual_seconds": 1.3916025,
+      "rainflow_seconds": 0.5621385333333334,
+      "certificate_seconds": 0.21117316666666666,
+      "score_seconds": 0.005680933333333332,
+      "prediction_seconds": 0.11120863333333335,
+      "interpolation_seconds": 0.003949699999999967,
+      "linear_correction_seconds": 0.10882016666666668
+    },
+    "min_online_s": 4.959516,
+    "max_online_s": 5.0039888
+  },
+  "residual": {
+    "queries_per_six_conditions": 550,
+    "repeat_online_totals_s": [
+      4.646209499999999,
+      4.6654477,
+      4.7180976
+    ],
+    "mean_components_s": {
+      "online_seconds": 4.676584933333333,
+      "query_seconds": 2.586140933333333,
+      "residual_seconds": 1.3354493666666667,
+      "rainflow_seconds": 0.37436940000000013,
+      "certificate_seconds": 0.2059046,
+      "score_seconds": 0.002434366666666666,
+      "prediction_seconds": 0.11136640000000002,
+      "interpolation_seconds": 0.0038640000000000007,
+      "linear_correction_seconds": 0.1090815
+    },
+    "min_online_s": 4.646209499999999,
+    "max_online_s": 4.7180976
+  },
+  "goal": {
+    "queries_per_six_conditions": 550,
+    "repeat_online_totals_s": [
+      4.7688372,
+      4.7660527,
+      4.839218
+    ],
+    "mean_components_s": {
+      "online_seconds": 4.7913692999999995,
+      "query_seconds": 2.5852476,
+      "residual_seconds": 1.3365747333333335,
+      "rainflow_seconds": 0.37780563333333333,
+      "certificate_seconds": 0.20573866666666665,
+      "score_seconds": 0.11478463333333333,
+      "prediction_seconds": 0.11050223333333332,
+      "interpolation_seconds": 0.0038642,
+      "linear_correction_seconds": 0.10814333333333333
+    },
+    "min_online_s": 4.7660527,
+    "max_online_s": 4.839218
+  },
+  "direct": {
+    "repeat_solve_count_s": [
+      2.599402,
+      2.6244329,
+      2.6471875
+    ],
+    "repeat_certified_s": [
+      2.6272471,
+      2.6533823,
+      2.6743135
+    ],
+    "mean_components_s": {
+      "direct_seconds": 2.623674133333333,
+      "direct_certified_seconds": 2.6516476333333334,
+      "direct_solve_seconds": 2.6183899333333334,
+      "direct_count_seconds": 0.0052842,
+      "direct_terminal_certificate_seconds": 0.0332577
+    }
+  },
+  "setup": {
+    "calibration_solves": 27,
+    "calibration_seconds": 0.1163962,
+    "fit_seconds": 0.1199096,
+    "ridge": 1,
+    "maximum_residual_N": 9.458744898438454e-11,
+    "assembly_seconds": 0.1024797,
+    "dual_seconds": 0.0391744,
+    "preload_setup_seconds": 0.0064511
+  },
+  "goal_vs_residual_total_time_ratio": 1.0245444845550684,
+  "goal_vs_direct_certified_total_time_ratio": 1.8069404244246678,
+  "goal_vs_uniform_total_time_reduction": 0.03700937984278263
+}

@@ -1,0 +1,3 @@
+-r Code_and_Data/requirements.txt
+matplotlib==3.10.8
+PyMuPDF==2.2

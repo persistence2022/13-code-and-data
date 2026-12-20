@@ -1,0 +1,4 @@
+﻿event,m,amplitude,left_controlling_set,event_controlling_set,right_controlling_set,demand_at_exchange,polynomial_demand_difference,contact_channel,endpoint_index
+First contact release,3 and 5,0.8502595516830406,129,129,129,,,4,20
+Governing-material exchange,3,0.8626209207234051,129,129;177,177,0.2839803206709167,5.828670879282072e-15,,
+Governing-material exchange,5,0.8634594888705948,129,129;177,177,0.12461451631343326,2.933851078745775e-15,,

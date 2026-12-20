@@ -1,0 +1,59 @@
+{
+  "role": "Descriptive study design and data provenance. These fields do not generate the explicit load and operator arrays or change deployment parameters.",
+  "description": {
+    "seed": 202610258,
+    "benchmark_role": "Known-operator strongly convex unilateral-contact numerical benchmark; no physical validation.",
+    "training_grid": {
+      "N_N": [
+        0,
+        120000,
+        240000
+      ],
+      "Mx_over_R_N": [
+        -160000,
+        0,
+        160000
+      ],
+      "My_over_R_N": [
+        -160000,
+        0,
+        160000
+      ]
+    },
+    "paths_per_cell": 3,
+    "path_cells": [
+      "lowload_proportional",
+      "lowload_nonproportional",
+      "highload_proportional",
+      "highload_nonproportional"
+    ],
+    "material_sections_per_bolt": 3,
+    "material_angles": 16,
+    "primary_error": "absolute_log_Dmax_ratio_m5",
+    "selection_error": "fixed_material_point_regret_m5",
+    "fitting_information": "Training loads and corresponding outputs/displacements only; explicit 27-fold leave-one-out refits all centers/scales/hinge thresholds on each 26-point fold. Fixed physical output normalization. No test outputs or contact pressures for fitting, tuning, or query selection.",
+    "runtime_information": "Prescribed query loads, fitted model, specified benchmark operator and residual; exact requested outputs only after query allocation.",
+    "stress_certificate": "Known-operator global K-energy residual: eta=sqrt(r' inv(K) r); delta_j=sqrt(c_j' inv(K) c_j)*eta plus numeric guard. Also account for finite exact-reference residual when auditing bounds.",
+    "contact_model_scope": "Strongly convex finite-penalty unilateral foundation; negative signed gap is permitted compression. This is not exact rigid Signorini complementarity.",
+    "adaptive_correction": "Same initial hinge model. Periodic piecewise-linear correction along prescribed path parameter through queried exact displacements. Residual-priority next query maximizes certified stress error; comparator uses nested uniform time indices. Full path inputs are known in advance.",
+    "candidate_alpha": [
+      0.5,
+      2,
+      8
+    ],
+    "primary_statistic": "1 - mean(goal stopping queries)/mean(residual stopping queries)",
+    "primary_threshold": 0.1,
+    "primary_comparator": "residual",
+    "primary_acceptance": "At least 10% reduction of paired mean stopping queries versus residual; all accepted paths satisfy audited demand coverage and at most 5% material selection regret.",
+    "secondary": [
+      "uniform comparison",
+      "median and per-path query differences",
+      "operator and nominal-path-cell strata",
+      "m3 at the m5 stopping point",
+      "measured timing and full residual cost"
+    ],
+    "checkpoint_rule": "Certify after every unique query, including budget zero; stop on width<=0.10 AND regret_upper<=0.05; full fallback 32. All policies share this rule.",
+    "selection_rule": "Smallest across-old48 mean stopping queries among alpha=.5,2,8; tie uses first declared value.",
+    "inference_unit": "72 specified paths clustered within six known numerical operators; not physical independent specimens."
+  }
+}

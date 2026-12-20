@@ -1,0 +1,26 @@
+publication_id,publication_pdf,drawing_or_rendering_source,model_or_data,collection_id,vector_input
+01,Figures/Figure_01.pdf,Figures/Figure_01.pptx,Certification/Ring/online.py,,
+02,Figures/Figure_02.pdf,Certification/Plots/plots.py,Certification/Beam/two_coordinate.csv,,
+03,Figures/Figure_03.pdf,Vector/render.py | Figures/Figure_03.fig,Code_and_Data/reference_data/mechanism,03,Vector/Vector_inputs/Figure_02.pdf
+04,Figures/Figure_04.pdf,Vector/render.py | Figures/Figure_04.fig,Extensions/Exchange/Derived,20,Vector/Vector_inputs/Figure_03.pdf
+05,Figures/Figure_05.pdf,Certification/Plots/plots.py,Certification/Ring/replay_by_path.csv,,
+06,Figures/Figure_06.pdf,Vector/render.py | Figures/Figure_06.fig,Code_and_Data/reference_data/decision,09,Vector/Vector_inputs/Figure_05.pdf
+07,Figures/Figure_07.pdf,Vector/render.py | Figures/Figure_07.fig,Code_and_Data/reference_data/engineering,12,Vector/Vector_inputs/Figure_06.pdf
+08,Figures/Figure_08.pdf,Vector/render.py | Figures/Figure_08.fig,Code_and_Data/reference_data/engineering,13,Vector/Vector_inputs/Figure_07.pdf
+09,Figures/Figure_09.pdf,Figures/Figure_09.pptx,Certification/Beam/two_beams.py,,
+10,Figures/Figure_10.pdf,Certification/Plots/plots.py,Certification/Beam/beam_stops.csv,,
+11,Figures/Figure_11.pdf,Vector/render.py | Figures/Figure_11.fig | Figures/Figure_11b_Pretension.pptx | Figures/Figure_11cd_Observation_sites.pptx,Code_and_Data/reference_data/continuum,14,Vector/Vector_inputs/Figure_09.pdf
+12,Figures/Figure_12.pdf,Vector/render.py | Figures/Figure_12.fig,Code_and_Data/reference_data/continuum,17,Vector/Vector_inputs/Figure_10.pdf
+S1,Figures/Figure_S1.pdf,Vector/render.py | Figures/Figure_S1.fig,Code_and_Data/reference_data/mechanism,S1,Vector/Vector_inputs/Figure_S1.pdf
+S2,Figures/Figure_S2.pdf,Vector/render.py | Figures/Figure_S2.fig,Code_and_Data/reference_data/decision,S2,Vector/Vector_inputs/Figure_S2.pdf
+S3,Figures/Figure_S3.pdf,Vector/render.py | Figures/Figure_S3.fig,Code_and_Data/reference_data/decision,S3,Vector/Vector_inputs/Figure_S3.pdf
+S4,Figures/Figure_S4.pdf,Vector/render.py | Figures/Figure_S4.fig,Code_and_Data/reference_data/decision,S4,Vector/Vector_inputs/Figure_S4.pdf
+S5,Figures/Figure_S5.pdf,Vector/render.py | Figures/Figure_S5.fig | Figures/Figure_S5ab_Geometry.pptx,Code_and_Data/reference_data/continuum,S5,Vector/Vector_inputs/Figure_S5.pdf
+S6,Figures/Figure_S6.pdf,Vector/render.py | Figures/Figure_S6.fig,Code_and_Data/reference_data/continuum,S6,Vector/Vector_inputs/Figure_S6.pdf
+S7,Figures/Figure_S7.pdf,Vector/render.py | Figures/Figure_S7.fig,Code_and_Data/reference_data/continuum,S7,Vector/Vector_inputs/Figure_S7.pdf
+S8,Figures/Figure_S8.pdf,Vector/render.py | Figures/Figure_S8.fig,Code_and_Data/reference_data/continuum,S8,Vector/Vector_inputs/Figure_S8.pdf
+S9,Figures/Figure_S9.pdf,Vector/render.py | Figures/Figure_S9.fig,Code_and_Data/reference_data/engineering,S9,Vector/Vector_inputs/Figure_S9.pdf
+S10,Figures/Figure_S10.pdf,Vector/render.py | Figures/Figure_S10.fig,Code_and_Data/reference_data/engineering,S10,Vector/Vector_inputs/Figure_S10.pdf
+S11,Figures/Figure_S11.pdf,Vector/render.py | Figures/Figure_S11.fig,Extensions/Mesh,S11,Vector/Vector_inputs/Figure_S11.pdf
+S12,Figures/Figure_S12.pdf,Vector/render.py | Figures/Figure_S12.fig,Extensions/Scale,S12,Vector/Vector_inputs/Figure_S12.pdf
+GA,Figures/Graphical_Abstract.pdf,Certification/Plots/plots.py,Certification/Ring/replay_by_path.csv | Certification/Beam/two_coordinate.csv,,

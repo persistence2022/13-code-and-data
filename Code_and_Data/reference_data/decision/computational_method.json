@@ -1,0 +1,33 @@
+{
+  "cohort_policies": 216,
+  "paths": 72,
+  "policies": [
+    "uniform",
+    "residual",
+    "goal"
+  ],
+  "pairs": 3,
+  "matlab_threads": 2,
+  "timed_scope": "Online allocation, exact requested equilibria, residual evaluation, demand counting, interval certification and stopping; calibration and file I/O excluded. Each full sweep follows an untimed warmup.",
+  "measurement_order": [
+    "general API, short-history kernel",
+    "short-history kernel, general API",
+    "general API, short-history kernel"
+  ],
+  "pair_online_seconds": [
+    [
+      56.725677,
+      17.7111398
+    ],
+    [
+      58.9335378,
+      17.6499204
+    ],
+    [
+      79.8691498,
+      25.003284
+    ]
+  ],
+  "median_paired_speedup": 3.202824755523466,
+  "finite_history_convention": "A specified finite loading block retaining all residual half cycles. The periodic displacement interpolant does not change the rainflow counting convention."
+}

@@ -1,0 +1,408 @@
+{
+  "study": "Theory relationships and phase–amplitude mechanism refinement of the same research",
+  "grid": {
+    "operators": [
+      "O3",
+      "O4"
+    ],
+    "independent_parameter_cells": 4392,
+    "time_endpoints": 33,
+    "unique_time_states": 32,
+    "fixed_materials": 384,
+    "exponents": [
+      3,
+      5
+    ],
+    "role": "Exploratory sampled mechanism comparison"
+  },
+  "finite_summary": [
+    {
+      "operator_id": "O3",
+      "unique_grid_cells": 2196,
+      "ratio_below_one_count_tolerance_1e_10": 0,
+      "ratio_below_one_count_raw": 521,
+      "minimum_ratio": 0.9999999999999041,
+      "minimum_at": {
+        "phase_degrees": 0,
+        "amplitude": 0.01,
+        "unilateral_D5max": 7.790301280091785e-13,
+        "closed_D5max": 7.790301280092532e-13
+      },
+      "maximum_ratio": 277.1918614687303,
+      "maximum_at": {
+        "phase_degrees": 260,
+        "amplitude": 1.2,
+        "unilateral_D5max": 5.125120171615873,
+        "closed_D5max": 0.018489432353676925
+      },
+      "maximum_closed_selected_regret": 0.9926954500336893,
+      "maximum_cross_exponent_regret": 0.06281672520868709,
+      "different_exponent_controller_count": 139,
+      "first_release_min": 0.46765061108643985,
+      "first_release_max": 0.5707277170161033
+    },
+    {
+      "operator_id": "O4",
+      "unique_grid_cells": 2196,
+      "ratio_below_one_count_tolerance_1e_10": 6,
+      "ratio_below_one_count_raw": 949,
+      "minimum_ratio": 0.9944100931683891,
+      "minimum_at": {
+        "phase_degrees": 100,
+        "amplitude": 1.05,
+        "unilateral_D5max": 0.8794020218645442,
+        "closed_D5max": 0.8843454304275953
+      },
+      "maximum_ratio": 2.7474742516578843,
+      "maximum_at": {
+        "phase_degrees": 260,
+        "amplitude": 1.2,
+        "unilateral_D5max": 4.276185462014394,
+        "closed_D5max": 1.5564060188859103
+      },
+      "maximum_closed_selected_regret": 0.6359906980939836,
+      "maximum_cross_exponent_regret": 0.3502110287454273,
+      "different_exponent_controller_count": 334,
+      "first_release_min": 0.8921445463213982,
+      "first_release_max": 1.037081590142974
+    }
+  ],
+  "periodic_summary": [
+    {
+      "operator_id": "O3",
+      "unique_cells": 2196,
+      "by_exponent": [
+        {
+          "m": 3,
+          "periodic_to_finite_min": 1.0452744434487553,
+          "periodic_to_finite_max": 1.5992824357142854,
+          "periodic_to_finite_maximum_at": {
+            "phase_degrees": 20,
+            "amplitude": 0.57,
+            "periodic_Dmax": 0.018780171954038867,
+            "finite_Dmax": 0.011742873888095385
+          },
+          "different_controlling_sets_count": 422,
+          "different_controlling_bolt_count": 422,
+          "periodic_closed_selected_regret_max": 0.9223337596205594,
+          "periodic_minus_finite_regret_min": -0.9357171859815377,
+          "periodic_minus_finite_regret_max": 0.09313249667011703,
+          "periodic_unilateral_to_closed_min": 0.9953774299757574,
+          "periodic_unilateral_to_closed_max": 27.657355670235944,
+          "periodic_suppression_cells_tolerance_1e_10": 1,
+          "periodic_minimum_ratio_at": {
+            "phase_degrees": 80,
+            "amplitude": 0.55,
+            "unilateral_Dmax": 0.009866594085065118,
+            "closed_Dmax": 0.009912414917128893
+          },
+          "periodic_maximum_ratio_at": {
+            "phase_degrees": 260,
+            "amplitude": 1.2,
+            "unilateral_Dmax": 2.8473824043959004,
+            "closed_Dmax": 0.10295208400780599
+          }
+        },
+        {
+          "m": 5,
+          "periodic_to_finite_min": 1.0753995598795072,
+          "periodic_to_finite_max": 1.8823045802790368,
+          "periodic_to_finite_maximum_at": {
+            "phase_degrees": 20,
+            "amplitude": 0.57,
+            "periodic_Dmax": 0.0013253147653800486,
+            "finite_Dmax": 0.0007040915584360854
+          },
+          "different_controlling_sets_count": 341,
+          "different_controlling_bolt_count": 341,
+          "periodic_closed_selected_regret_max": 0.9866875989833718,
+          "periodic_minus_finite_regret_min": -0.9902628761667389,
+          "periodic_minus_finite_regret_max": 0.10797830782339224,
+          "periodic_unilateral_to_closed_min": 0.9923075939294091,
+          "periodic_unilateral_to_closed_max": 252.92760521444933,
+          "periodic_suppression_cells_tolerance_1e_10": 1,
+          "periodic_minimum_ratio_at": {
+            "phase_degrees": 80,
+            "amplitude": 0.55,
+            "unilateral_Dmax": 0.0004538845877168048,
+            "closed_Dmax": 0.0004574031182402634
+          },
+          "periodic_maximum_ratio_at": {
+            "phase_degrees": 260,
+            "amplitude": 1.2,
+            "unilateral_Dmax": 5.719896043696158,
+            "closed_Dmax": 0.02261475586599746
+          }
+        }
+      ]
+    },
+    {
+      "operator_id": "O4",
+      "unique_cells": 2196,
+      "by_exponent": [
+        {
+          "m": 3,
+          "periodic_to_finite_min": 1.0676077381434714,
+          "periodic_to_finite_max": 1.5902520693088475,
+          "periodic_to_finite_maximum_at": {
+            "phase_degrees": 0,
+            "amplitude": 1.09,
+            "periodic_Dmax": 1.6203137164483778,
+            "finite_Dmax": 1.0189036994321257
+          },
+          "different_controlling_sets_count": 980,
+          "different_controlling_bolt_count": 980,
+          "periodic_closed_selected_regret_max": 0.48463511581607166,
+          "periodic_minus_finite_regret_min": -0.39600820143181437,
+          "periodic_minus_finite_regret_max": 0.126504315536472,
+          "periodic_unilateral_to_closed_min": 0.9999628290693311,
+          "periodic_unilateral_to_closed_max": 1.9311844210927818,
+          "periodic_suppression_cells_tolerance_1e_10": 17,
+          "periodic_minimum_ratio_at": {
+            "phase_degrees": 90,
+            "amplitude": 1.01,
+            "unilateral_Dmax": 0.8905447935401588,
+            "closed_Dmax": 0.890577897149429
+          },
+          "periodic_maximum_ratio_at": {
+            "phase_degrees": 260,
+            "amplitude": 1.2,
+            "unilateral_Dmax": 2.813217667712702,
+            "closed_Dmax": 1.4567317533147932
+          }
+        },
+        {
+          "m": 5,
+          "periodic_to_finite_min": 1.114003889195473,
+          "periodic_to_finite_max": 1.8770166160316182,
+          "periodic_to_finite_maximum_at": {
+            "phase_degrees": 180,
+            "amplitude": 1.15,
+            "periodic_Dmax": 2.750953614353546,
+            "finite_Dmax": 1.4655989674559207
+          },
+          "different_controlling_sets_count": 910,
+          "different_controlling_bolt_count": 910,
+          "periodic_closed_selected_regret_max": 0.6672476199043975,
+          "periodic_minus_finite_regret_min": -0.5165667882708429,
+          "periodic_minus_finite_regret_max": 0.1801669110439602,
+          "periodic_unilateral_to_closed_min": 0.9999963978553881,
+          "periodic_unilateral_to_closed_max": 2.981557005648724,
+          "periodic_suppression_cells_tolerance_1e_10": 17,
+          "periodic_minimum_ratio_at": {
+            "phase_degrees": 90,
+            "amplitude": 1.01,
+            "unilateral_Dmax": 0.8064213698581241,
+            "closed_Dmax": 0.8064242747149801
+          },
+          "periodic_maximum_ratio_at": {
+            "phase_degrees": 260,
+            "amplitude": 1.2,
+            "unilateral_Dmax": 5.581390756034457,
+            "closed_Dmax": 1.8719718407061159
+          }
+        }
+      ]
+    }
+  ],
+  "release_and_competition": [
+    {
+      "operator_id": "O3",
+      "by_exponent": [
+        {
+          "m": 3,
+          "phases_with_pre_release_controller_change": 0,
+          "different_initial_materials_across_phase": 2,
+          "phases_with_sampled_material_change": 34,
+          "first_sampled_change_amplitudes": [
+            0.53,
+            0.55,
+            0.57,
+            0.57,
+            0.57,
+            0.57,
+            0.55,
+            0.55,
+            0.57,
+            0.55,
+            0.55,
+            0.57,
+            null,
+            null,
+            0.59,
+            0.59,
+            0.61,
+            0.61,
+            0.59,
+            0.57,
+            0.55,
+            0.53,
+            0.53,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.53,
+            0.53
+          ],
+          "minimum_sampled_change_minus_first_release": 0.001835646823781234
+        },
+        {
+          "m": 5,
+          "phases_with_pre_release_controller_change": 0,
+          "different_initial_materials_across_phase": 2,
+          "phases_with_sampled_material_change": 35,
+          "first_sampled_change_amplitudes": [
+            0.53,
+            0.55,
+            0.55,
+            0.57,
+            0.57,
+            0.57,
+            0.55,
+            0.55,
+            0.57,
+            0.55,
+            0.55,
+            0.57,
+            0.57,
+            null,
+            0.59,
+            0.59,
+            0.61,
+            0.61,
+            0.57,
+            0.57,
+            0.55,
+            0.53,
+            0.53,
+            0.51,
+            0.51,
+            0.51,
+            0.49,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.51,
+            0.53,
+            0.53
+          ],
+          "minimum_sampled_change_minus_first_release": 0.001835646823781234
+        }
+      ]
+    },
+    {
+      "operator_id": "O4",
+      "by_exponent": [
+        {
+          "m": 3,
+          "phases_with_pre_release_controller_change": 0,
+          "different_initial_materials_across_phase": 3,
+          "phases_with_sampled_material_change": 36,
+          "first_sampled_change_amplitudes": [
+            1.09,
+            1.13,
+            1.11,
+            1.09,
+            1.07,
+            1.07,
+            1.07,
+            1.05,
+            1.03,
+            0.99,
+            1.07,
+            1.07,
+            1.07,
+            1.09,
+            1.09,
+            1.11,
+            1.13,
+            1.13,
+            1.17,
+            1.13,
+            1.09,
+            1.07,
+            1.05,
+            1.01,
+            1.01,
+            1.01,
+            0.99,
+            1.01,
+            1.03,
+            1.01,
+            1.01,
+            1.03,
+            1.01,
+            1.03,
+            1.05,
+            1.05
+          ],
+          "minimum_sampled_change_minus_first_release": 0.023673084353678542
+        },
+        {
+          "m": 5,
+          "phases_with_pre_release_controller_change": 0,
+          "different_initial_materials_across_phase": 2,
+          "phases_with_sampled_material_change": 36,
+          "first_sampled_change_amplitudes": [
+            1.07,
+            1.11,
+            1.09,
+            1.07,
+            1.07,
+            1.07,
+            1.05,
+            1.05,
+            1.03,
+            1.05,
+            1.07,
+            1.07,
+            1.07,
+            1.09,
+            1.09,
+            1.09,
+            1.13,
+            1.13,
+            1.15,
+            1.13,
+            1.07,
+            1.05,
+            1.05,
+            1.01,
+            0.99,
+            0.99,
+            0.99,
+            1.01,
+            1.03,
+            1.03,
+            1.01,
+            1.03,
+            1.01,
+            1.03,
+            1.05,
+            1.05
+          ],
+          "minimum_sampled_change_minus_first_release": 0.0329184098570261
+        }
+      ]
+    }
+  ],
+  "theory": [
+    "Finite symmetric power rainflow with all residual half cycles has a root-demand seminorm for m≥1.",
+    "A strong positive-definite structural term and a monotone contact term yield the energy-residual stress bound.",
+    "The global root interval contains no more uncertainty than the integral interval; local cycle traces provide the additional contraction.",
+    "For fixed finite samples and material maps, affine parameterized loads in strongly convex penalty contact produce continuous piecewise-affine solutions; integer-power rainflow demands are continuous piecewise polynomials after contact and counting partitions.",
+    "First release and controller competition are distinct boundaries. For a fixed load shape in the initially closed homogeneous model, controller migration requires passing first release; varying phase changes the load shape and can change controller within the closed regime."
+  ],
+  "counting_interpretation": "The finite-block and periodic demand functionals are distinct. The secondary comparison quantifies the boundary effect rather than changing the earlier deployment target. Both counting conventions retain contact-induced demand amplification and selected-location loss in these specified models."
+}

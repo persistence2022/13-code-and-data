@@ -1,0 +1,25 @@
+{
+  "development_only": true,
+  "tie_rule": "Smallest alpha in declared order",
+  "selected_alpha": 8,
+  "candidates": [
+    {
+      "alpha": 0.5,
+      "mean_queries": 23.4375,
+      "mean_reduction_vs_residual": 0.008810572687224627,
+      "all_accepted": true
+    },
+    {
+      "alpha": 2,
+      "mean_queries": 22.916666666666668,
+      "mean_reduction_vs_residual": 0.03083700440528625,
+      "all_accepted": true
+    },
+    {
+      "alpha": 8,
+      "mean_queries": 22.375,
+      "mean_reduction_vs_residual": 0.053744493392070436,
+      "all_accepted": true
+    }
+  ]
+}

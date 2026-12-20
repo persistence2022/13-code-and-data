@@ -1,0 +1,20 @@
+figure,matlab_source,source_pdf,plotting_program,numerical_data,additional_editable_panel,data_collection_id
+03,Figures/Figure_03.fig,Vector_inputs/Figure_02.pdf,Publication_Figures/source/mechanism/plot_mechanism_figures.m,Code_and_Data/reference_data/mechanism,,03
+04,Figures/Figure_04.fig,Vector_inputs/Figure_03.pdf,Extensions/plot_assessment.m,Extensions/Exchange/Derived,,20
+06,Figures/Figure_06.fig,Vector_inputs/Figure_05.pdf,Publication_Figures/source/decision/plot_decision_figures.m,Code_and_Data/reference_data/decision,,09
+07,Figures/Figure_07.fig,Vector_inputs/Figure_06.pdf,Code_and_Data/models/engineering/utilities/plot_engineering_figures.m,Code_and_Data/reference_data/engineering,,12
+08,Figures/Figure_08.fig,Vector_inputs/Figure_07.pdf,Code_and_Data/models/engineering/utilities/plot_engineering_figures.m,Code_and_Data/reference_data/engineering,,13
+11,Figures/Figure_11.fig,Vector_inputs/Figure_09.pdf,Publication_Figures/source/continuum/plot_continuum_extensions.m,Code_and_Data/reference_data/continuum,Figures/Figure_11b_Pretension.pptx | Figures/Figure_11cd_Observation_sites.pptx,14
+12,Figures/Figure_12.fig,Vector_inputs/Figure_10.pdf,Publication_Figures/source/continuum/plot_continuum_extensions.m,Code_and_Data/reference_data/continuum,,17
+S1,Figures/Figure_S1.fig,Vector_inputs/Figure_S1.pdf,Publication_Figures/source/mechanism/plot_mechanism_figures.m,Code_and_Data/reference_data/mechanism,,S1
+S2,Figures/Figure_S2.fig,Vector_inputs/Figure_S2.pdf,Publication_Figures/source/decision/plot_decision_figures.m,Code_and_Data/reference_data/decision,,S2
+S3,Figures/Figure_S3.fig,Vector_inputs/Figure_S3.pdf,Publication_Figures/source/decision/plot_decision_figures.m,Code_and_Data/reference_data/decision,,S3
+S4,Figures/Figure_S4.fig,Vector_inputs/Figure_S4.pdf,Publication_Figures/source/decision/plot_computation_performance.m,Code_and_Data/reference_data/decision,,S4
+S5,Figures/Figure_S5.fig,Vector_inputs/Figure_S5.pdf,Publication_Figures/source/continuum/plot_continuum_figures.m,Code_and_Data/reference_data/continuum,Figures/Figure_S5ab_Geometry.pptx,S5
+S6,Figures/Figure_S6.fig,Vector_inputs/Figure_S6.pdf,Publication_Figures/source/continuum/plot_continuum_figures.m,Code_and_Data/reference_data/continuum,,S6
+S7,Figures/Figure_S7.fig,Vector_inputs/Figure_S7.pdf,Publication_Figures/source/continuum/plot_continuum_figures.m,Code_and_Data/reference_data/continuum,,S7
+S8,Figures/Figure_S8.fig,Vector_inputs/Figure_S8.pdf,Publication_Figures/source/continuum/plot_mesh_refinement.m,Code_and_Data/reference_data/continuum,,S8
+S9,Figures/Figure_S9.fig,Vector_inputs/Figure_S9.pdf,Code_and_Data/models/engineering/utilities/plot_engineering_figures.m,Code_and_Data/reference_data/engineering,,S9
+S10,Figures/Figure_S10.fig,Vector_inputs/Figure_S10.pdf,Code_and_Data/models/engineering/utilities/plot_engineering_figures.m,Code_and_Data/reference_data/engineering,,S10
+S11,Figures/Figure_S11.fig,Vector_inputs/Figure_S11.pdf,Extensions/plot_assessment.m,Extensions/Mesh,,S11
+S12,Figures/Figure_S12.fig,Vector_inputs/Figure_S12.pdf,Extensions/plot_assessment.m,Extensions/Scale,,S12

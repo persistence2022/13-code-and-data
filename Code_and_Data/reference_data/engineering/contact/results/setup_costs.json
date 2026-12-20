@@ -1,0 +1,10 @@
+{
+  "calibration_solves": 27,
+  "calibration_seconds": 0.1163962,
+  "fit_seconds": 0.1199096,
+  "ridge": 1,
+  "maximum_residual_N": 9.4587448984384537E-11,
+  "assembly_seconds": 0.1024797,
+  "dual_seconds": 0.0391744,
+  "preload_setup_seconds": 0.0064511
+}

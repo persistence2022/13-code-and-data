@@ -11,8 +11,9 @@ here=Path(__file__).resolve().parent
 cli=argparse.ArgumentParser()
 cli.add_argument('root',nargs='?',type=Path,default=here.parents[1])
 cli.add_argument('--out',type=Path,default=here/'recomputed')
-args=cli.parse_args()
-args.out.mkdir(exist_ok=True,parents=True)
+args=cli.parse_args() if __name__=='__main__' else cli.parse_args([])
+if __name__=='__main__':
+    args.out.mkdir(exist_ok=True,parents=True)
 src=args.root/'Code_and_Data'
 def jread(name):
     return json.loads((src/name).read_text(encoding='utf-8-sig'))

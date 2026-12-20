@@ -11,6 +11,7 @@ publication_id,publication_pdf,drawing_or_rendering_source,model_or_data,collect
 10,Figures/Figure_10.pdf,Certification/Plots/plots.py,Certification/Beam/beam_stops.csv,,
 11,Figures/Figure_11.pdf,Vector/render.py | Figures/Figure_11.fig | Figures/Figure_11b_Pretension.pptx | Figures/Figure_11cd_Observation_sites.pptx,Code_and_Data/reference_data/continuum,14,Vector/Vector_inputs/Figure_09.pdf
 12,Figures/Figure_12.pdf,Vector/render.py | Figures/Figure_12.fig,Code_and_Data/reference_data/continuum,17,Vector/Vector_inputs/Figure_10.pdf
+13,Figures/Figure_13.pdf,Figures/Figure_13.pptx,Certification/Study/ramp_plot.csv | Certification/Study/crosshead_thresholds.csv,,
 S1,Figures/Figure_S1.pdf,Vector/render.py | Figures/Figure_S1.fig,Code_and_Data/reference_data/mechanism,S1,Vector/Vector_inputs/Figure_S1.pdf
 S2,Figures/Figure_S2.pdf,Vector/render.py | Figures/Figure_S2.fig,Code_and_Data/reference_data/decision,S2,Vector/Vector_inputs/Figure_S2.pdf
 S3,Figures/Figure_S3.pdf,Vector/render.py | Figures/Figure_S3.fig,Code_and_Data/reference_data/decision,S3,Vector/Vector_inputs/Figure_S3.pdf

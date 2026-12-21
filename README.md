@@ -27,10 +27,12 @@ python Certification/Ring/site_choice.py
 python Certification/Study/crosshead.py
 python -B Certification/Study/selection.py
 python -B Certification/Intervals/interval_boxes.py
+python -B Certification/Intervals/extreme_checks.py
 python -B Certification/Temporal/replay_temporal.py
 python -B Certification/Temporal/adaptive_temporal.py --repeats 4
 python -B Certification/Grillage/grillage.py
 python -B Certification/Grillage/placement.py
+python -B Certification/Grillage/modes.py
 python Strip/strip_comparison.py --repeats 1
 python Certification/Continuum/prefix.py
 ```
@@ -40,9 +42,9 @@ python Certification/Continuum/prefix.py
 * **Strip.** A single sweep gives the operation counts for comparison with [the supplied tables](Strip/results). The default output is `Strip/recomputed`. Use ten repeats for the timing study. See [the strip model](Strip/README.txt) for units and condensation.
 * **Three-dimensional example.** The last command recounts longitudinal stress histories at 45 exterior sites under four conditions. These observations illustrate the effect of stress recovery and contact assumptions. The discrete certificates address the specified discrete equilibrium.
 * **Site selection.** [Ring decisions](Certification/Ring/README_selection.md) and [the crosshead study](Certification/Study/README.md) give the first acceptance for each rule in Table 5. The crosshead uses prescribed perturbations. Its case frequencies describe the chosen parameter grid. The selection calculation compares nominal histories and gives the nine additional ramp cases.
-* **Interval extrema.** [The finite-box study](Certification/Intervals/README.md) compares projected minima, candidate signals and temporal bounds with direct extrema. See Section S20.
+* **Interval extrema.** [The finite-box study](Certification/Intervals/README.md) compares projected minima, candidate signals and temporal bounds with direct extrema. [Endpoint and power comparisons](Certification/Intervals/README_extremes.md) reuse the 244,800 vertices to evaluate eight exponents, the three candidate histories at power five and the three-sample equality construction. See Sections 3.9, 3.10 and S20.
 * **Query counts and timing.** [The temporal study](Certification/Temporal/README.md) separates fixed-order replay on 288 histories from adaptive acquisition on 72. Use the four timed sweeps of the adaptive study for Section S21. Table 2 uses a separate experiment.
-* **Sensor placement.** [The grillage study](Certification/Grillage/README.md) solves 12 loading histories at two resolutions and evaluates all 255 nonempty installations. Section S22 and Figure 15 use the record-specific choices.
+* **Sensor placement.** [The grillage study](Certification/Grillage/README.md) solves 12 loading histories at two resolutions and evaluates all 255 nonempty installations. Figure 15 uses the record-specific choices. The [force redistribution study](Certification/Grillage/README_modes.md) compares the minimum sensor count and uniqueness on four grids of 81 coefficients each. See Section 10.3, Figure 16 and Table S29.
 
 Run timing experiments in separate processes on an otherwise idle machine. Plotting reads the supplied tables directly. To plot recomputed results, copy the corresponding tables into the locations in [Figure_map.csv](Figure_map.csv) in a working copy.
 
@@ -78,7 +80,7 @@ python Vector/render.py
 | Article figures | Source |
 | --- | --- |
 | 01 and 09 | Editable PowerPoint diagrams in the companion artwork |
-| 02, 05, 10, 14 and the graphical abstract | `Certification/Plots/plots.py` reads the ring, beam, temporal and crosshead tables and writes to `Certification/Plots/rendered` |
+| 02, 05, 10, 14, 16 and the graphical abstract | `Certification/Plots/plots.py` reads the ring, beam, temporal, interval and grillage tables and writes to `Certification/Plots/rendered` |
 | 13 | Editable PowerPoint drawing and plot in `Figures/Figure_13.pptx` with [the plotted points](Certification/Study/ramp_plot.csv) and [thresholds](Certification/Study/crosshead_thresholds.csv) |
 | 15 | Editable PowerPoint drawing and plot in `Figures/Figure_15.pptx` with [geometry](Certification/Grillage/model.json) and [placement outcomes](Certification/Grillage/placement.csv) |
 | 03, 04, 06, 07, 08, 11, 12 | Local model labels 03, 20, 09, 12, 13, 14, 17, respectively |

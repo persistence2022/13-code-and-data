@@ -22,7 +22,7 @@ green='#009E73'
 grey='#737373'
 mpl.rcParams.update({'font.family':'serif','font.serif':['Times New Roman','DejaVu Serif'],'mathtext.fontset':'stix','font.size':10,'axes.titleweight':'bold','axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#546376','axes.labelcolor':navy,'text.color':navy,'xtick.color':navy,'ytick.color':navy,'xtick.labelsize':9,'ytick.labelsize':9,'pdf.fonttype':42,'legend.frameon':False,'legend.fontsize':9})
 def axis(ax,label,gr='y'):
-    ax.set_title(label[:3] if label.startswith('(') and ax.figure.get_figwidth()<7.4 else label,loc='left',pad=4,fontsize=10 if label.startswith('(') else 11)
+    ax.set_title(label[:3] if label.startswith('(') and ax.figure.get_figwidth()<7.4 else label,loc='left',pad=4,fontsize=11,fontweight='bold')
     ax.grid(axis=gr,color='#DCE3E9',lw=.6)
     ax.set_axisbelow(True)
 def keys(labels):return {x['method']:x for x in labels}
@@ -93,23 +93,46 @@ for ax,key,tag in [(a,'interpolated','(a)'),(b,'frozen','(b)')]:
     axis(ax,tag);profile(ax,key)
 f.legend(*a.get_legend_handles_labels(),loc='upper center',ncol=3,bbox_to_anchor=(.52,1.015),columnspacing=2,handlelength=2)
 save(f,'Figure_14')
-f=plt.figure(figsize=(7.55,3.72))
-f.text(.047,.916,'Can a selected site capture 95% of peak rainflow demand?',fontweight='bold',fontsize=14)
-f.text(.047,.842,'Stress intervals at fixed sites     /     Finite blocks     /     Unilateral contact',color=grey,fontsize=10)
-a=f.add_axes([.104,.225,.347,.466])
-axis(a,'(a)   Ring histories at fixed order');profile(a,'interpolated')
-a.legend(loc='upper left',handlelength=1.5,fontsize=8.6,borderpad=.1)
-b=f.add_axes([.568,.225,.388,.466])
-axis(b,'(b)   Eccentric crosshead','x')
-d=read('Study/shifted_ramp.csv')[4]
-v=[100*float(d[k]) for k in ['width','loss']]
-b.barh([1,0],v,height=.46,color=[blue,orange])
-for i,(t,x) in enumerate(zip([10,5],v)):
-    y=1-i
-    b.plot([t,t],[y-.29,y+.29],color=navy,lw=1.35,ls='--')
-    b.text(.23,y,['Width','Loss'][i]+f'  {x:.2f}%',color='white',va='center',fontsize=9.1,fontweight='bold')
-    b.text(t+.16,y+.27,f'{t}% limit',fontsize=8.3)
-b.set(xlim=(0,13.7),ylim=(-.45,1.65),xticks=[0,5,10],yticks=[],xlabel='Width or loss (%)')
-f.text(.045,.045,'7,741 to 3,153 queries across 288 histories',fontsize=10,color=green,fontweight='bold')
-f.text(.546,.045,'Peak width passes. Site retention fails.',fontsize=10,color=orange,fontweight='bold')
+modes=[v for v in read('Grillage/mode_scan.csv') if v['shape']=='quadratic' and v['grid']=='main' and v['samples']=='129']
+assert len(modes)==81
+coeff=np.array([float(v['c']) for v in modes])
+num=np.array([int(v['minimum']) for v in modes])
+amb=np.array([int(v['base_unique'])==0 for v in modes])
+assert all(int(v['time_unique']) for v in modes)
+def placement(ax,ga=False):
+    ax.plot(coeff,num,'o',c=blue,ms=3.2,label='Projection + time envelope')
+    ax.scatter(coeff[amb],num[amb],edgecolor=orange,s=45,linewidths=1.15,facecolor='none',label='Two centres inconclusive',zorder=4)
+    ax.set(xlim=(-.012,.415),ylim=(1.52,4.78 if ga else 4.64),xticks=[0,.1,.2,.3,.4],yticks=[2,3,4],xlabel='Load redistribution coefficient, $c$',ylabel='Minimum sensor count')
+    ax.legend(loc='upper left',fontsize=8.4 if ga else 8.7,handlelength=1.0,borderpad=.2,handletextpad=.3,labelspacing=.35)
+f,(a,b)=plt.subplots(1,2,figsize=(7.18,2.98))
+f.subplots_adjust(left=.09,right=.978,bottom=.21,top=.89,wspace=.29)
+axis(a,'(a)')
+axis(b,'(b)')
+for col,ls,x,t in [(blue,'-','retention_a','0°'),(green,'--','retention_b','180°')]:
+    a.plot(coeff,[100*float(v[x]) for v in modes],lw=1.55,c=col,ls=ls,label=t)
+a.axhline(95,color=grey,lw=1.3,ls=':',label='95% target')
+a.set(xlim=(-.012,.415),ylim=(0,106),xticks=[0,.1,.2,.3,.4],yticks=[0,25,50,75,100],xlabel='Load redistribution coefficient, $c$',ylabel='Peak retained by rods 2 and 6 (%)')
+a.legend(loc='lower left',handlelength=1.55,borderpad=.35,fontsize=9)
+placement(b)
+save(f,'Figure_16')
+f=plt.figure(figsize=(7.7,3.68))
+f.text(.048,.905,'How many sensors capture at least 95% of peak rainflow demand?',fontweight='bold',fontsize=13.5)
+f.text(.048,.825,'Stress intervals from contact residuals bound the demand at each candidate site.',color=grey,fontsize=10)
+a=f.add_axes([.085,.23,.355,.456])
+axis(a,'(a)   Missed maxima at power five','x')
+r=next(v for v in read('Intervals/endpoint_summary.csv') if v['n']=='all')
+n=int(r['boxes'])
+temporal=read('Intervals/endpoint_candidates.csv')
+miss=sum(float(v['temporal'])+5.e-9<float(v['maximum']) for v in temporal)
+bars=[int(r['best_two_below']),int(r['best_three_below']),miss]
+a.set(xlim=(0,620),ylim=(-.5,2.6),yticks=[],xticks=[0,200,400,600],xlabel='Interval boxes out of '+str(n))
+a.barh([2,1,0],bars,height=.53,color=[grey,grey,blue])
+for i,(s,value) in enumerate(zip(['Two signals','Three signals','Time envelope'],bars)):
+    a.text(10,2-i,s,color='white' if value else blue,va='center',fontsize=9.3,fontweight='bold')
+    a.text(value+14 if value else 230,2-i,str(value),color=navy,va='center',fontsize=10,fontweight='bold')
+b=f.add_axes([.551,.23,.414,.456])
+axis(b,'(b)   Grillage at fixed resultant and moments')
+placement(b,True)
+f.text(.05,.045,'The envelope bounds all 960 maxima.',fontsize=10,color=navy,fontweight='bold')
+f.text(.535,.045,'One minimum set at each of 81 settings.',fontsize=10,color=navy,fontweight='bold')
 save(f,'Graphical_Abstract')

@@ -18,13 +18,13 @@ ARTICLE AND SUPPLEMENTARY CALCULATIONS
 
 For the current article, use the root README.md for execution order and the individual guides in Certification for field names, conventions and output locations. Section numbers in this block refer to the accompanying Supplementary Information.
 
-S19. Certification/Study/controls.csv compares site choices, stopping rules and stress intervals on the two-rod grid. The separate ramp calculations in shifted_ramp.csv supply the crosshead panel of the graphical abstract.
+S19. Certification/Study/controls.csv compares site choices, stopping rules and stress intervals on the two-rod grid. The separate ramp calculations in shifted_ramp.csv identify changes in the preferred site with ramp amplitude.
 
-S20. Certification/Intervals contains the interval-box inputs, extrema comparisons and worked examples. Candidate histories and the bounds use the same intervals at each time. The demand uses half-cycle weighting and the stated reference stress.
+S20. Certification/Intervals contains the interval-box inputs, extrema comparisons and worked examples. Candidate histories and the bounds use the same intervals at each time. The demand uses half-cycle weighting and the stated reference stress. The endpoint_candidates and endpoint_summary tables compare two and three upper candidates with the envelope. The ratio_by_power and three_point_ratio tables give the ratios for the shared boxes and for the equality construction, respectively.
 
 S21. Certification/Temporal/fixed_paths.csv records stopping budgets for both predictors. The corresponding totals give Table 6. The online study uses online_paths.csv for the adaptive decisions and online_sweeps.csv for the four measured repetitions. The queries exclude calibration. Total times include calibration and fitting for the adaptive strategies.
 
-S22. Certification/Grillage/model.json defines the beam grid, supports and loads. The reference and selection tables distinguish the 12 loading histories and their two sampling resolutions. In placement.csv each row specifies one interval method and one subset of the eight rods. The positive count tests retention alone. The joint count also requires the peak width criterion. Timing and cost tables refer to equilibrium and certification with all rods available.
+S22. Certification/Grillage/model.json defines the beam grid, supports and loads. The reference and selection tables distinguish the 12 loading histories and their two sampling resolutions. In placement.csv each row specifies one interval method and one subset of the eight rods. The positive count tests retention alone. The joint count also requires the peak width criterion. Timing and cost tables refer to equilibrium and certification with all rods available. The table mode_sites.csv contains the reference demands and site bounds for the original and redistributed records. The tables mode_scan.csv and mode_summary.csv give the installation decisions and counts in Figure 16 and Table S29.
 
 MATLAB OPERATIONS
 
@@ -56,7 +56,7 @@ run_research('fe_compute','continuum')
 Run eight new Abaqus continuum solutions and extract their fields. Each job requests two CPUs and 2,048 MB.
 
 run_research('figures')
-Generate editable figures and vector exports. The MATLAB programs in Publication_Figures read numerical arrays in Code_and_Data/reference_data. Certification/Plots/plots.py draws the graphical abstract.
+Generate editable figures and vector exports. The MATLAB programs in Publication_Figures read numerical arrays in Code_and_Data/reference_data. Certification/Plots/plots.py draws Figures 2, 5, 10, 14 and 16 and the graphical abstract. The graphical abstract combines endpoint_summary.csv, endpoint_candidates.csv and mode_scan.csv.
 
 SCIENTIFIC INPUTS AND TABULAR OUTPUTS
 
@@ -85,8 +85,8 @@ Code_and_Data/models/engineering/models contains the raw and contact studies. Th
 
 Sections S10 and S11
 
-The Budgets and Exchange calculations in Extensions provide Table S20 and
-Figures 19 and 20. Mesh provides the common-site demands for Figure S11.
+The Budgets and Exchange calculations in Extensions supply Table S20 and
+Figure 4. Mesh provides the common-site demands for Figure S11.
 Scale provides the matched timings in Table S21 and Figure S12. The
 data dictionary in each folder specifies the comparison unit. The same
 loads recur across budgets, policies, transfer tests and spatial refinements.

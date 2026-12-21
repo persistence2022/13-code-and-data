@@ -14,7 +14,7 @@ publication_id,publication_pdf,drawing_or_rendering_source,model_or_data,collect
 13,Figures/Figure_13.pdf,Figures/Figure_13.pptx,Certification/Study/ramp_plot.csv | Certification/Study/crosshead_thresholds.csv,,
 14,Figures/Figure_14.pdf,Certification/Plots/plots.py,Certification/Temporal/fixed_paths.csv,,
 15,Figures/Figure_15.pdf,Figures/Figure_15.pptx,Certification/Grillage/model.json | Certification/Grillage/placement.csv,,
-16,Figures/Figure_16.pdf,Certification/Plots/plots.py,Certification/Grillage/mode_scan.csv,,
+16,Figures/Figure_16.pdf,Certification/Plots/plots.py,Certification/Grillage/mode_scan.csv | Certification/Grillage/placement_bounds.csv,,
 S1,Figures/Figure_S1.pdf,Vector/render.py | Figures/Figure_S1.fig,Code_and_Data/reference_data/mechanism,S1,Vector/Vector_inputs/Figure_S1.pdf
 S2,Figures/Figure_S2.pdf,Vector/render.py | Figures/Figure_S2.fig,Code_and_Data/reference_data/decision,S2,Vector/Vector_inputs/Figure_S2.pdf
 S3,Figures/Figure_S3.pdf,Vector/render.py | Figures/Figure_S3.fig,Code_and_Data/reference_data/decision,S3,Vector/Vector_inputs/Figure_S3.pdf
@@ -27,4 +27,4 @@ S9,Figures/Figure_S9.pdf,Vector/render.py | Figures/Figure_S9.fig,Code_and_Data/
 S10,Figures/Figure_S10.pdf,Vector/render.py | Figures/Figure_S10.fig,Code_and_Data/reference_data/engineering,S10,Vector/Vector_inputs/Figure_S10.pdf
 S11,Figures/Figure_S11.pdf,Vector/render.py | Figures/Figure_S11.fig,Extensions/Mesh,S11,Vector/Vector_inputs/Figure_S11.pdf
 S12,Figures/Figure_S12.pdf,Vector/render.py | Figures/Figure_S12.fig,Extensions/Scale,S12,Vector/Vector_inputs/Figure_S12.pdf
-GA,Figures/Graphical_Abstract.pdf,Certification/Plots/plots.py,Certification/Intervals/endpoint_summary.csv | Certification/Intervals/endpoint_candidates.csv | Certification/Grillage/mode_scan.csv,,
+GA,Figures/Graphical_Abstract.pdf,Certification/Plots/plots.py,Certification/Intervals/endpoint_summary.csv | Certification/Intervals/endpoint_candidates.csv | Certification/Grillage/mode_scan.csv | Certification/Grillage/placement_bounds.csv,,

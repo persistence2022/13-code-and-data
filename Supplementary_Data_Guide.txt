@@ -22,9 +22,18 @@ S19. Certification/Study/controls.csv compares site choices, stopping rules and 
 
 S20. Certification/Intervals contains the interval-box inputs, extrema comparisons and worked examples. Candidate histories and the bounds use the same intervals at each time. The demand uses half-cycle weighting and the stated reference stress. The endpoint_candidates and endpoint_summary tables compare two and three upper candidates with the envelope. The ratio_by_power and three_point_ratio tables give the ratios for the shared boxes and for the equality construction, respectively.
 
-S21. Certification/Temporal/fixed_paths.csv records stopping budgets for both predictors. The corresponding totals give Table 6. The online study uses online_paths.csv for the adaptive decisions and online_sweeps.csv for the four measured repetitions. The queries exclude calibration. Total times include calibration and fitting for the adaptive strategies.
+S21. Certification/Temporal/fixed_paths.csv records stopping budgets for both predictors. The corresponding totals and the midpoint rows of update_totals.csv give Table 7. The online study uses online_paths.csv for the adaptive decisions and online_sweeps.csv for the four measured repetitions. The queries exclude calibration. Total times include calibration and fitting for the adaptive strategies.
 
-S22. Certification/Grillage/model.json defines the beam grid, supports and loads. The reference and selection tables distinguish the 12 loading histories and their two sampling resolutions. In placement.csv each row specifies one interval method and one subset of the eight rods. The positive count tests retention alone. The joint count also requires the peak width criterion. Timing and cost tables refer to equilibrium and certification with all rods available. The table mode_sites.csv contains the reference demands and site bounds for the original and redistributed records. The tables mode_scan.csv and mode_summary.csv give the installation decisions and counts in Figure 16 and Table S29.
+S22. Certification/Grillage/model.json defines the beam grid, supports and loads. The reference and selection tables distinguish the 12 loading histories and their two sampling resolutions. In placement.csv each row specifies one interval method and one subset of the eight rods. The positive count tests retention alone. The joint count also requires the peak width criterion. Timing and cost tables refer to equilibrium and certification with all rods available. The table mode_sites.csv contains the reference demands and site bounds for the original and redistributed records. The tables mode_scan.csv and mode_summary.csv give the installation decisions and counts in Figure 16(a,b) and Table S29. The four upper bounds and direct retention in Figure 16(c) use placement_bounds.csv for rod 5 at 180 degrees.
+
+S23.1. Certification/Temporal/update_paths.csv gives the fixed-order midpoint comparison. The five online methods use control_paths.csv for decisions, control_sweeps.csv for each paired run and control_totals.csv for summaries in Tables 4 and S30. These studies share the same mechanical histories. A cache miss, an equilibrium query, a residual evaluation and a projected history are separate units of work.
+
+S23.2. Certification/Beam/long_paths.csv gives first acceptance per phase, sampling grid and method. The query and operation totals in long_counts.csv and times in long_timing.csv give Table S31. Compare the rival stopping rule with the rival column in beam_stops.csv.
+
+S23.3. Certification/Grillage/placement_bounds.csv lists intervals by rod. The tables placement_decisions.csv and placement_totals.csv distinguish the two retention targets. Table S32 uses placement_cost.csv and placement_times.csv for the quadratic mode with 129 samples. Off-grid settings are excluded from the totals.
+
+S23.4. Certification/Grillage/selective_calls.csv records the single-site evaluations on the 95% grid. The paired comparisons for Table S33 are in selective_times.csv. The last two records in a decision are the added records at 0 and 180 degrees.
+
 
 MATLAB OPERATIONS
 

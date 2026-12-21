@@ -33,18 +33,23 @@ python -B Certification/Temporal/adaptive_temporal.py --repeats 4
 python -B Certification/Grillage/grillage.py
 python -B Certification/Grillage/placement.py
 python -B Certification/Grillage/modes.py
+python -B Certification/Temporal/fixed_update.py
+python -B Certification/Temporal/ring_controls.py --online --repeats 4
+python -B Certification/Beam/long_records.py --repeats 4
+python -B Certification/Grillage/placement_work.py --repeats 4
+python -B Certification/Grillage/selective.py --repeats 4
 python Strip/strip_comparison.py --repeats 1
 python Certification/Continuum/prefix.py
 ```
 
-* **Finite histories and beams.** The first script enumerates short histories, including ties and plateaus. The second solves the two-coordinate example and 16 coupled-beam histories. It replaces the five CSV tables in [Beam](Certification/Beam).
+* **Finite histories and beams.** The first script enumerates short histories, including ties and plateaus. The second solves the two-coordinate example and 16 coupled-beam histories. It replaces the five original CSV tables in [Beam](Certification/Beam). The [long-record calculation](Certification/Beam/README_long.md) uses the strongest rival in the loss bound for Table S31.
 * **Rings.** The three fixed query sequences and adaptive policies use the same 72 histories. The branch calculation prints summary statistics. Replay and online acquisition write to `Certification/Ring/rerun`. The [ordered-range calculation](Certification/Ring/README_ordered.txt) writes three tables to `Certification/Ring/recomputed`. The scripts accept `--out` to redirect these outputs.
 * **Strip.** A single sweep gives the operation counts for comparison with [the supplied tables](Strip/results). The default output is `Strip/recomputed`. Use ten repeats for the timing study. See [the strip model](Strip/README.txt) for units and condensation.
 * **Three-dimensional example.** The last command recounts longitudinal stress histories at 45 exterior sites under four conditions. These observations illustrate the effect of stress recovery and contact assumptions. The discrete certificates address the specified discrete equilibrium.
-* **Site selection.** [Ring decisions](Certification/Ring/README_selection.md) and [the crosshead study](Certification/Study/README.md) give the first acceptance for each rule in Table 5. The crosshead uses prescribed perturbations. Its case frequencies describe the chosen parameter grid. The selection calculation compares nominal histories and gives the nine additional ramp cases.
+* **Site selection.** [Ring decisions](Certification/Ring/README_selection.md) and [the crosshead study](Certification/Study/README.md) give the first acceptance for each rule in Table 6. The crosshead uses prescribed perturbations. Its case frequencies describe the chosen parameter grid. The selection calculation compares nominal histories and gives the nine additional ramp cases.
 * **Interval extrema.** [The finite-box study](Certification/Intervals/README.md) compares projected minima, candidate signals and temporal bounds with direct extrema. [Endpoint and power comparisons](Certification/Intervals/README_extremes.md) reuse the 244,800 vertices to evaluate eight exponents, the three candidate histories at power five and the three-sample equality construction. See Sections 3.9, 3.10 and S20.
-* **Query counts and timing.** [The temporal study](Certification/Temporal/README.md) separates fixed-order replay on 288 histories from adaptive acquisition on 72. Use the four timed sweeps of the adaptive study for Section S21. Table 2 uses a separate experiment.
-* **Sensor placement.** [The grillage study](Certification/Grillage/README.md) solves 12 loading histories at two resolutions and evaluates all 255 nonempty installations. Figure 15 uses the record-specific choices. The [force redistribution study](Certification/Grillage/README_modes.md) compares the minimum sensor count and uniqueness on four grids of 81 coefficients each. See Section 10.3, Figure 16 and Table S29.
+* **Query counts and timing.** [The temporal study](Certification/Temporal/README.md) separates fixed-order replay on 288 histories from adaptive acquisition on 72. The four-method timing study belongs to Section S21. Table 2 uses a separate experiment. The [five-method comparison](Certification/Temporal/README_controls.md) gives Tables 4 and S30. Add the midpoint replay to the fixed-order results for Table 7.
+* **Sensor placement.** [The grillage study](Certification/Grillage/README.md) solves 12 loading histories at two resolutions and evaluates all 255 nonempty installations. Figure 15 uses the record-specific choices. The [force redistribution study](Certification/Grillage/README_modes.md) compares the minimum sensor count and uniqueness on four grids of 81 coefficients each. See Section 10.3, Figure 16 and Tables S29 and S32. The [selective calculation](Certification/Grillage/README_placement.md) tests whether reducing a single upper bound resolves the placement and gives Table S33.
 
 Run timing experiments in separate processes on an otherwise idle machine. Plotting reads the supplied tables directly. To plot recomputed results, copy the corresponding tables into the locations in [Figure_map.csv](Figure_map.csv) in a working copy.
 

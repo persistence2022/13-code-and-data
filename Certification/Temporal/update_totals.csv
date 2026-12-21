@@ -1,0 +1,7 @@
+predictor,family,paths,baseline,midpoint,secant_lower,secant_temporal,updates_32,updates_33,max_midpoint_loss,midpoint_before_baseline,midpoint_before_temporal,midpoint_tied_temporal,midpoint_after_temporal
+interpolated,principal,72,1219,1181,1054,427,27332,27575,0.0,11,0,2,70
+interpolated,additional,216,6522,6436,6081,2726,113033,114176,0.0,35,0,1,215
+interpolated,all,288,7741,7617,7135,3153,140365,141751,0.0,46,0,3,285
+frozen,principal,72,313,294,286,222,2155,2249,0.0,8,0,46,26
+frozen,additional,216,1859,1810,1759,1169,12977,13446,0.0,43,0,54,162
+frozen,all,288,2172,2104,2045,1391,15132,15695,0.0,51,0,100,188

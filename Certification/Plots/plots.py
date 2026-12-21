@@ -104,8 +104,9 @@ def placement(ax,ga=False):
     ax.scatter(coeff[amb],num[amb],edgecolor=orange,s=45,linewidths=1.15,facecolor='none',label='Two centres inconclusive',zorder=4)
     ax.set(xlim=(-.012,.415),ylim=(1.52,4.78 if ga else 4.64),xticks=[0,.1,.2,.3,.4],yticks=[2,3,4],xlabel='Load redistribution coefficient, $c$',ylabel='Minimum sensor count')
     ax.legend(loc='upper left',fontsize=8.4 if ga else 8.7,handlelength=1.0,borderpad=.2,handletextpad=.3,labelspacing=.35)
-f,(a,b)=plt.subplots(1,2,figsize=(7.18,2.98))
-f.subplots_adjust(left=.09,right=.978,bottom=.21,top=.89,wspace=.29)
+f=plt.figure(figsize=(7.18,5.11))
+a=f.add_axes([.096,.614,.377,.329])
+b=f.add_axes([.592,.614,.377,.329])
 axis(a,'(a)')
 axis(b,'(b)')
 for col,ls,x,t in [(blue,'-','retention_a','0°'),(green,'--','retention_b','180°')]:
@@ -114,6 +115,18 @@ a.axhline(95,color=grey,lw=1.3,ls=':',label='95% target')
 a.set(xlim=(-.012,.415),ylim=(0,106),xticks=[0,.1,.2,.3,.4],yticks=[0,25,50,75,100],xlabel='Load redistribution coefficient, $c$',ylabel='Peak retained by rods 2 and 6 (%)')
 a.legend(loc='lower left',handlelength=1.55,borderpad=.35,fontsize=9)
 placement(b)
+g=f.add_axes([.096,.115,.525,.318])
+axis(g,'(c)')
+sites=[v for v in read('Grillage/placement_bounds.csv') if v['shape']=='quadratic' and v['grid']=='main' and v['samples']=='129' and v['rod']=='5' and v['angle_deg']=='180' and .294<float(v['c'])<.311]
+sites.sort(key=lambda x:float(x['c']))
+labels=[format(float(v['c']),'.3f') for v in sites]
+assert labels==['0.295','0.300','0.305','0.310']
+series=[('project','Projection','^',grey),('secant_project','Secant + projection','s',orange),('combined','Secant + projection + time','o',blue),('midpoint','Midpoint update','D',green),('cache','Direct retention','x',navy)]
+for j,(k,name,m,col) in enumerate(series):
+    g.plot(np.arange(4)+(j-2)*.117,[100*float(v[k+'_upper']) for v in sites],linestyle='none',marker=m,c=col,mew=1.2,ms=5.1,mfc='white' if j in (0,1) else col,label=name)
+g.axhline(95,color=grey,lw=1.3,ls=':',label='95% target')
+g.set(xlim=(-.48,3.48),xticks=range(4),xticklabels=labels,ylim=(93.35,97.85),yticks=[94,95,96,97],xlabel='Load redistribution coefficient, $c$',ylabel='Rod 5 retention (%)')
+g.legend(loc='center left',bbox_to_anchor=(1.045,.49),fontsize=9.2,handlelength=1.1,borderpad=0,handletextpad=.6,labelspacing=.53)
 save(f,'Figure_16')
 f=plt.figure(figsize=(7.7,3.68))
 f.text(.048,.905,'How many sensors capture at least 95% of peak rainflow demand?',fontweight='bold',fontsize=13.5)
@@ -136,3 +149,4 @@ placement(b,True)
 f.text(.05,.045,'The envelope bounds all 960 maxima.',fontsize=10,color=navy,fontweight='bold')
 f.text(.535,.045,'One minimum set at each of 81 settings.',fontsize=10,color=navy,fontweight='bold')
 save(f,'Graphical_Abstract')
+
